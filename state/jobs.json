@@ -589,7 +589,7 @@
    "country": "Italy",
    "first_seen": "2026-11-19",
    "last_reported": "2026-11-19",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-03",
    "location": "Desio, Lombardia",
    "posted": "2026-11-18",
    "reports": [
@@ -599,7 +599,7 @@
    "ti": "tecnico operatore su fune",
    "title": "Tecnico Operatore su Fune",
    "urls": [
-    "https://to.indeed.com/aakqmc2pc47k"
+    "https://to.indeed.com/aagfmbpgxx8f"
    ]
   },
   "02af8b34e5": {
@@ -676,6 +676,26 @@
    "title": "Industrial Insulation Fitter / Industrial Painter / Scaffolder",
    "urls": [
     "https://to.indeed.com/aarxz764tclh"
+   ]
+  },
+  "0317616dc7": {
+   "city": "hatfield",
+   "co": "titchfield",
+   "company": "Titchfield Group",
+   "country": "United Kingdom",
+   "first_seen": "2026-12-03",
+   "last_reported": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "location": "Hatfield",
+   "posted": "2026-11-24",
+   "reports": [
+    "2026-12-03"
+   ],
+   "status": "active",
+   "ti": "abseiler rope access technician",
+   "title": "Abseiler (Rope Access Technician)",
+   "urls": [
+    "https://to.indeed.com/aanmwv7dmwkc"
    ]
   },
   "0320b504b7": {
@@ -4785,6 +4805,26 @@
    "title": "Climber / Line Technician",
    "urls": [
     "https://www.metaintro.com/job/climber-line-technician-at-at11-fe35859f-1e0c-5d5b-ae4b-9bc88f376ec8"
+   ]
+  },
+  "1492082f47": {
+   "city": "roma",
+   "co": "in job",
+   "company": "In Job",
+   "country": "Italy",
+   "first_seen": "2026-12-03",
+   "last_reported": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "location": "Roma, Lazio",
+   "posted": "2026-11-13",
+   "reports": [
+    "2026-12-03"
+   ],
+   "status": "active",
+   "ti": "manutentore operatore in fune",
+   "title": "MANUTENTORE - OPERATORE IN FUNE",
+   "urls": [
+    "https://to.indeed.com/aafvk99ymnfq"
    ]
   },
   "14b1956989": {
@@ -9246,11 +9286,11 @@
   "2639f27755": {
    "city": "london",
    "co": "alpha access",
-   "company": "alpha access",
+   "company": "Alpha Access",
    "country": "United Kingdom",
    "first_seen": "2026-11-17",
    "last_reported": "2026-11-17",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "location": "London",
    "posted": "2026-11-17",
    "reports": [
@@ -9260,7 +9300,7 @@
    "ti": "multi trade building maintenance technician irata level 2 level 3",
    "title": "Multi-Trade Building Maintenance Technician (IRATA Level 2 / Level 3)",
    "urls": [
-    "https://to.indeed.com/aag9q7bwp6gx"
+    "https://to.indeed.com/aa6xrcn8tlcs"
    ]
   },
   "26493f6f9a": {
@@ -10012,12 +10052,10 @@
    "company": "Gi Group (agency)",
    "country": "Italy",
    "first_seen": "2026-12-03",
-   "last_reported": "2026-12-03",
+   "last_reported": null,
    "last_seen": "2026-12-03",
    "location": "Villar San Costanzo, Cuneo",
-   "reports": [
-    "2026-12-03"
-   ],
+   "reports": [],
    "status": "active",
    "ti": "rocciatore addetto a lavori in fune trasfertista",
    "title": "Rocciatore / Addetto/a Lavori in Fune (Trasfertista)",
@@ -14298,12 +14336,10 @@
    "company": "Vivaldis (agency)",
    "country": "Belgium",
    "first_seen": "2026-12-03",
-   "last_reported": "2026-12-03",
+   "last_reported": null,
    "last_seen": "2026-12-03",
    "location": "Lebbeke",
-   "reports": [
-    "2026-12-03"
-   ],
+   "reports": [],
    "status": "active",
    "ti": "rigger monteur",
    "title": "Rigger-monteur",
@@ -15544,7 +15580,7 @@
    "first_seen": "2026-09-21",
    "last_reported": "2026-10-09",
    "last_seen": "2026-12-03",
-   "location": "Lisboa",
+   "location": "Lisboa (Barreiro)",
    "posted": "2026-09-11",
    "reports": [
     "2026-09-21",
@@ -15559,7 +15595,7 @@
    "ti": "pedreiros e pintores de alturas trabalhos em rapel",
    "title": "Pedreiros e Pintores de Alturas / Trabalhos em Rapel (M/F)",
    "urls": [
-    "https://to.indeed.com/aaqqmtkvwhx7"
+    "https://to.indeed.com/aayyvmbtsf4p"
    ]
   },
   "417dc3785e": {
@@ -16150,12 +16186,10 @@
    "company": "unspecified (via Rigg Access)",
    "country": "Netherlands",
    "first_seen": "2026-12-03",
-   "last_reported": "2026-12-03",
+   "last_reported": null,
    "last_seen": "2026-12-03",
    "location": "Netherlands / UK / Denmark",
-   "reports": [
-    "2026-12-03"
-   ],
+   "reports": [],
    "status": "active",
    "ti": "rope access wind turbine technicians uk netherlands denmark",
    "title": "Rope Access Wind Turbine Technicians (UK, Netherlands, Denmark)",
@@ -17715,7 +17749,7 @@
    "country": "Italy",
    "first_seen": "2026-10-06",
    "last_reported": "2026-10-30",
-   "last_seen": "2026-11-23",
+   "last_seen": "2026-12-03",
    "location": "Villar San Costanzo, Cuneo",
    "posted": "2026-10-05",
    "reports": [
@@ -17724,7 +17758,7 @@
    ],
    "status": "active",
    "ti": "rocciatore addetto a lavori in fune trasfertista",
-   "title": "ROCCIATORE / ADDETTO/A LAVORI IN FUNE (Trasfertista)",
+   "title": "Rocciatore / Addetto/a Lavori in Fune (Trasfertista)",
    "urls": [
     "https://www.gigroup.it/offerte-lavoro-dettaglio/villar-san-costanzo-cuneo-rocciatore-addetto-a-lavori-in-fune-trasfertista/1367061/"
    ]
@@ -23866,19 +23900,20 @@
    "company": "Copius Group",
    "country": "United Kingdom",
    "first_seen": "2026-09-26",
-   "last_reported": "2026-09-26",
-   "last_seen": "2026-11-05",
+   "last_reported": "2026-12-03",
+   "last_seen": "2026-12-03",
    "location": "United Kingdom",
    "posted": "2026-07-07",
    "reports": [
-    "2026-09-26"
+    "2026-09-26",
+    "2026-12-03"
    ],
    "status": "active",
    "ti": "rope access technician",
    "title": "Rope Access Technician",
    "urls": [
-    "https://uk.jooble.org/jdp/-8004432323882718081",
     "https://uk.jooble.org/jdp/-2672323770406086694",
+    "https://uk.jooble.org/jdp/-8004432323882718081",
     "https://uk.linkedin.com/jobs/view/rope-access-technician-at-copius-group-4432985166"
    ]
   },
@@ -24009,11 +24044,11 @@
   "63b82ed195": {
    "city": "london",
    "co": "alpha access",
-   "company": "alpha access",
+   "company": "Alpha Access",
    "country": "United Kingdom",
    "first_seen": "2026-11-17",
    "last_reported": "2026-11-17",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "location": "London",
    "posted": "2026-11-17",
    "reports": [
@@ -24023,7 +24058,7 @@
    "ti": "level 3 irata rope access technician window cleaning",
    "title": "Level 3 IRATA Rope Access Technician – Window Cleaning",
    "urls": [
-    "https://to.indeed.com/aa9xpngb9rj7"
+    "https://to.indeed.com/aamjvlkgycj9"
    ]
   },
   "63be41a027": {
@@ -33020,7 +33055,7 @@
    "first_seen": "2026-12-03",
    "last_reported": "2026-12-03",
    "last_seen": "2026-12-03",
-   "location": "bundesweit (nationwide)",
+   "location": "bundesweit",
    "reports": [
     "2026-12-03"
    ],
@@ -33927,14 +33962,14 @@
    ]
   },
   "8dccecd661": {
-   "city": "",
+   "city": "dublin",
    "co": "grosvenor cleaning services",
    "company": "Grosvenor Cleaning Services",
    "country": "Ireland",
    "first_seen": "2026-11-04",
    "last_reported": "2026-11-04",
-   "last_seen": "2026-12-02",
-   "location": "Ireland",
+   "last_seen": "2026-12-03",
+   "location": "Dublin, Ireland (nationwide projects)",
    "posted": "2026-11-04",
    "reports": [
     "2026-11-04"
@@ -33943,7 +33978,7 @@
    "ti": "irata level 3 rope access supervisor",
    "title": "IRATA Level 3 Rope Access Supervisor",
    "urls": [
-    "https://to.indeed.com/aasbc6w944vz"
+    "https://to.indeed.com/aabhcjsp4gzh"
    ]
   },
   "8df78bef0c": {
@@ -39128,7 +39163,7 @@
    "country": "Italy",
    "first_seen": "2026-08-09",
    "last_reported": "2026-10-04",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-03",
    "location": "Roma, Lazio",
    "posted": "2025-09-18",
    "reports": [
@@ -39145,7 +39180,7 @@
    "ti": "operatore su fune",
    "title": "OPERATORE SU FUNE",
    "urls": [
-    "https://to.indeed.com/aawmw9ng9fw9",
+    "https://to.indeed.com/aawzrzv72lrc",
     "https://it.bebee.com/job/ca46ddb38ea072fe5e4065935c58e8ea",
     "https://it.trabajo.org/offerta-3815-2c7033d7b88069a808f3c9eab1c223e9"
    ]
@@ -49139,7 +49174,7 @@
    "country": "Italy",
    "first_seen": "2026-08-24",
    "last_reported": "2026-08-24",
-   "last_seen": "2026-11-12",
+   "last_seen": "2026-12-03",
    "location": "Roma, Lazio",
    "posted": "2026-08-04",
    "reports": [
@@ -49149,7 +49184,7 @@
    "ti": "operatore trice su fune",
    "title": "Operatore/trice su fune",
    "urls": [
-    "https://to.indeed.com/aanwsldshk7g"
+    "https://to.indeed.com/aa2czlqxrlsn"
    ]
   },
   "ce51a3470c": {
@@ -49641,6 +49676,25 @@
    "title": "Operario de producción - Sección utillaje",
    "urls": [
     "https://to.indeed.com/aak76xg2bhdz"
+   ]
+  },
+  "d0b3750826": {
+   "city": "lebbeke",
+   "co": "vivaldis",
+   "company": "Vivaldis",
+   "country": "Belgium",
+   "first_seen": "2026-12-03",
+   "last_reported": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "location": "Lebbeke",
+   "reports": [
+    "2026-12-03"
+   ],
+   "status": "active",
+   "ti": "rigger monteur",
+   "title": "Rigger-monteur",
+   "urls": [
+    "https://www.vdab.be/vindeenjob/vacatures/74770575/rigger-monteur"
    ]
   },
   "d0b49374cb": {
@@ -55358,6 +55412,25 @@
     "https://www.camo-emploi.fr/offres/cordiste-nettoyage-vitre-h-f-115040-c6m"
    ]
   },
+  "eb03d3542c": {
+   "city": "copenhagen",
+   "co": "sky work",
+   "company": "Sky-Work Aps",
+   "country": "Denmark",
+   "first_seen": "2026-12-03",
+   "last_reported": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "location": "Copenhagen",
+   "reports": [
+    "2026-12-03"
+   ],
+   "status": "active",
+   "ti": "rope access supervisor irata sprat level 3 inspection maintenance installation copenhagen",
+   "title": "Rope Access Supervisor IRATA/SPRAT Level 3 - Inspection, Maintenance, Installation, Copenhagen",
+   "urls": [
+    "https://rigg-access.com/jobs/rope-access-supervisor-irata-sprat-level-3-inspection-maintenance-installation-copenhagen-denmark/10591"
+   ]
+  },
   "eb16a55544": {
    "city": "",
    "co": "unspecified anetva bolsa empleo listing",
@@ -58783,6 +58856,25 @@
    "title": "Kolonnenführer (m/w/d) Bauten- und Korrosionsschutz",
    "urls": [
     "https://to.indeed.com/aal8v2vq68dt"
+   ]
+  },
+  "fa032cd19d": {
+   "city": "",
+   "co": "recruiter via rigg access",
+   "company": "(recruiter, via Rigg Access)",
+   "country": "Netherlands",
+   "first_seen": "2026-12-03",
+   "last_reported": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "location": "Netherlands / Denmark / United Kingdom",
+   "reports": [
+    "2026-12-03"
+   ],
+   "status": "active",
+   "ti": "rope access wind turbine technicians needed in united kingdom netherlands and denmark",
+   "title": "Rope Access Wind Turbine Technicians Needed in United Kingdom, Netherlands and Denmark",
+   "urls": [
+    "https://www.rigg-access.com/jobs/rope-access-wind-turbine-technicians-needed-in-united-kingdom-netherlands-and-denmark/10616"
    ]
   },
   "fa04f19c83": {
