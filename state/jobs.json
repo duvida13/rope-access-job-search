@@ -1493,18 +1493,19 @@
    "company": "Altrad (BNL Altrad Services)",
    "country": "Netherlands",
    "first_seen": "2026-11-18",
-   "last_reported": "2026-11-18",
-   "last_seen": "2026-11-23",
-   "location": "Netherlands",
+   "last_reported": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "location": "Netherlands/Belgium",
    "reports": [
-    "2026-11-18"
+    "2026-11-18",
+    "2026-12-10"
    ],
    "status": "active",
    "ti": "uitvoerder rope access",
    "title": "Uitvoerder Rope Access",
    "urls": [
-    "https://bnlaltradservices.recruitee.com/o/uitvoerder-rope-access-10?lang=en",
-    "https://bnlaltradservices.recruitee.com/o/uitvoerder-rope-access-11?lang=en"
+    "https://bnlaltradservices.recruitee.com/o/uitvoerder-rope-access-11?lang=en",
+    "https://bnlaltradservices.recruitee.com/o/uitvoerder-rope-access-10?lang=en"
    ]
   },
   "06d28e785a": {
@@ -2609,8 +2610,8 @@
    },
    "first_seen": "2026-08-06",
    "last_reported": "2026-10-11",
-   "last_seen": "2026-12-09",
-   "location": "Dovre",
+   "last_seen": "2026-12-10",
+   "location": "Dovre, Norway",
    "posted": "2026-05-21",
    "reports": [
     "2026-08-06",
@@ -6093,7 +6094,7 @@
   "18040637c1": {
    "city": "",
    "co": "langset rope access",
-   "company": "Langset Rope Access",
+   "company": "Langset Rope Access AS",
    "country": "Norway",
    "excluded": {
     "date": "2026-11-27",
@@ -6101,7 +6102,7 @@
    },
    "first_seen": "2026-10-04",
    "last_reported": "2026-10-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "location": "Norway",
    "reports": [
     "2026-10-04"
@@ -6906,8 +6907,8 @@
    "country": "Norway",
    "first_seen": "2026-09-24",
    "last_reported": "2026-09-24",
-   "last_seen": "2026-12-09",
-   "location": "Norway (offshore)",
+   "last_seen": "2026-12-10",
+   "location": "Norway",
    "reports": [
     "2026-09-24"
    ],
@@ -8349,16 +8350,18 @@
    "company": "Altrad (BNL Altrad Services)",
    "country": "Netherlands",
    "first_seen": "2026-11-18",
-   "last_reported": "2026-11-18",
-   "last_seen": "2026-11-18",
-   "location": "Geleen",
+   "last_reported": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "location": "Netherlands/Belgium",
    "reports": [
-    "2026-11-18"
+    "2026-11-18",
+    "2026-12-10"
    ],
    "status": "active",
    "ti": "rope access supervisor irata 3",
-   "title": "Rope Access Supervisor (IRATA 3)",
+   "title": "Rope Access Supervisor IRATA 3",
    "urls": [
+    "https://bnlaltradservices.recruitee.com/o/rope-access-supervisor-irata-3-15?lang=en",
     "https://bnlaltradservices.recruitee.com/o/rope-access-supervisor-irata-3?lang=en"
    ]
   },
@@ -17131,12 +17134,13 @@
    "company": "Odfjell Energy",
    "country": "Norway",
    "first_seen": "2026-10-18",
-   "last_reported": "2026-11-15",
-   "last_seen": "2026-11-17",
+   "last_reported": "2026-12-10",
+   "last_seen": "2026-12-10",
    "location": "Norway",
    "reports": [
     "2026-10-18",
-    "2026-11-15"
+    "2026-11-15",
+    "2026-12-10"
    ],
    "status": "active",
    "ti": "rope access technician ris",
@@ -18008,8 +18012,8 @@
    "country": "Italy",
    "first_seen": "2026-10-06",
    "last_reported": "2026-10-30",
-   "last_seen": "2026-12-03",
-   "location": "Villar San Costanzo, Cuneo",
+   "last_seen": "2026-12-10",
+   "location": "Villar San Costanzo, Cuneo, Italy",
    "posted": "2026-10-05",
    "reports": [
     "2026-10-06",
@@ -18017,8 +18021,9 @@
    ],
    "status": "active",
    "ti": "rocciatore addetto a lavori in fune trasfertista",
-   "title": "Rocciatore / Addetto/a Lavori in Fune (Trasfertista)",
+   "title": "Rocciatore / Addetto a Lavori in Fune (Trasfertista)",
    "urls": [
+    "https://www.gigroup.it/offerte-lavoro-dettaglio/villar-san-costanzo-cuneo-rocciatore-addetto-a-lavori-in-fune-trasfertista/1381991/",
     "https://www.gigroup.it/offerte-lavoro-dettaglio/villar-san-costanzo-cuneo-rocciatore-addetto-a-lavori-in-fune-trasfertista/1367061/"
    ]
   },
@@ -19478,14 +19483,14 @@
    "country": "Norway",
    "first_seen": "2026-10-12",
    "last_reported": "2026-10-12",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "location": "Norway",
    "reports": [
     "2026-10-12"
    ],
    "status": "active",
    "ti": "tilkomsttekniker tt niva 1 2 3 klatrer",
-   "title": "Tilkomsttekniker, (TT) Nivå 1, 2, 3 (klatrer)",
+   "title": "Tilkomsttekniker (TT) Nivå 1, 2, 3 (klatrer)",
    "urls": [
     "https://karrierestart.no/ledig-stilling/295807"
    ]
@@ -28128,8 +28133,8 @@
    "country": "Norway",
    "first_seen": "2026-10-22",
    "last_reported": "2026-10-22",
-   "last_seen": "2026-12-09",
-   "location": "Norway (offshore)",
+   "last_seen": "2026-12-10",
+   "location": "Norway",
    "reports": [
     "2026-10-22"
    ],
@@ -40598,6 +40603,25 @@
     "https://to.indeed.com/aas2vs9gmf46"
    ]
   },
+  "aa74428208": {
+   "city": "souffelweyersheim",
+   "co": "unspecified employer via indeed",
+   "company": "(unspecified employer, via Indeed)",
+   "country": "France",
+   "first_seen": "2026-12-10",
+   "last_reported": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "location": "67460 Souffelweyersheim, France",
+   "reports": [
+    "2026-12-10"
+   ],
+   "status": "active",
+   "ti": "technicien poseur cordiste",
+   "title": "Technicien poseur cordiste H/F",
+   "urls": [
+    "https://fr.indeed.com/viewjob?jk=2b144933d6d680b3"
+   ]
+  },
   "aab9a28a0d": {
    "city": "",
    "co": "not disclosed in listing",
@@ -41241,15 +41265,16 @@
    "company": "Altrad (BNL Altrad Services)",
    "country": "Netherlands",
    "first_seen": "2026-11-18",
-   "last_reported": "2026-11-18",
-   "last_seen": "2026-11-18",
-   "location": "Rotterdam",
+   "last_reported": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "location": "Netherlands/Belgium",
    "reports": [
-    "2026-11-18"
+    "2026-11-18",
+    "2026-12-10"
    ],
    "status": "active",
    "ti": "rope access technician irata 1",
-   "title": "Rope Access Technician (IRATA 1)",
+   "title": "Rope Access Technician IRATA 1",
    "urls": [
     "https://bnlaltradservices.recruitee.com/o/rope-access-technician-irata-1-4?lang=en"
    ]
@@ -43097,6 +43122,25 @@
     "https://de.linkedin.com/jobs/view/industriekletterer-d-m-w-quereinsteiger-top-gehalt-at-frielingsdorf-nord-gmbh-4024974574"
    ]
   },
+  "b32b97c0b3": {
+   "city": "romsey",
+   "co": "unspecified employer via indeed",
+   "company": "(unspecified employer, via Indeed)",
+   "country": "United Kingdom",
+   "first_seen": "2026-12-10",
+   "last_reported": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "location": "Romsey, UK",
+   "reports": [
+    "2026-12-10"
+   ],
+   "status": "active",
+   "ti": "free lance irata rope access technician level 1",
+   "title": "Free Lance IRATA Rope Access Technician Level 1",
+   "urls": [
+    "https://uk.indeed.com/viewjob?jk=9b03f4193c19debb"
+   ]
+  },
   "b331502ccc": {
    "city": "zaragoza",
    "co": "acces vertical",
@@ -44380,6 +44424,25 @@
    "title": "MANUTENTORE - OPERATORE IN FUNE (M/F/X)",
    "urls": [
     "https://offertelavoro.samsic-hr.it/it/offerte/bol-1028000-manutentore-operatore-fune-m-f-x"
+   ]
+  },
+  "b9869c9c99": {
+   "city": "lisboa",
+   "co": "unspecified employer via olx",
+   "company": "(unspecified employer, via OLX)",
+   "country": "Portugal",
+   "first_seen": "2026-12-10",
+   "last_reported": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "location": "Lisboa, Portugal",
+   "reports": [
+    "2026-12-10"
+   ],
+   "status": "active",
+   "ti": "tecnico de acesso por cordas alpinista de construcao civil",
+   "title": "Técnico de Acesso por Cordas / Alpinista de Construção Civil",
+   "urls": [
+    "https://www.olx.pt/anuncio/emprego/contratamos-tcnico-de-acesso-por-cordas-alpinista-de-construo-civil-pedreiros-pintores-barradores-e-serventes-lisboa-integrao-imediata-IDJmDej.html"
    ]
   },
   "b987c922be": {
@@ -46616,7 +46679,7 @@
    },
    "first_seen": "2026-10-04",
    "last_reported": "2026-10-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-10",
    "location": "Norway",
    "reports": [
     "2026-10-04"
@@ -53365,8 +53428,8 @@
    },
    "first_seen": "2026-08-08",
    "last_reported": "2026-10-11",
-   "last_seen": "2026-12-09",
-   "location": "Norway (offshore)",
+   "last_seen": "2026-12-10",
+   "location": "Norway",
    "reports": [
     "2026-08-08",
     "2026-10-11"
@@ -59949,6 +60012,25 @@
     "https://uk.linkedin.com/jobs/view/window-cleaner-at-gb-rope-access-techs-4172641142"
    ]
   },
+  "fb743ec6ad": {
+   "city": "",
+   "co": "unspecified employer via vdab",
+   "company": "(unspecified employer, via VDAB)",
+   "country": "Belgium",
+   "first_seen": "2026-12-10",
+   "last_reported": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "location": "Belgium",
+   "reports": [
+    "2026-12-10"
+   ],
+   "status": "active",
+   "ti": "irata l3 technieker offshore industrie",
+   "title": "IRATA L3 Technieker Offshore Industrie",
+   "urls": [
+    "https://www.vdab.be/vindeenjob/vacatures/73571813/irata-l3-technieker-offshore-industrie"
+   ]
+  },
   "fb79b3af80": {
    "city": "lancashire",
    "co": "recruitment agency unspecified",
@@ -60931,7 +61013,7 @@
   }
  },
  "meta": {
-  "last_run": "2026-12-09",
+  "last_run": "2026-12-10",
   "migrated_from": "seen_jobs.json"
  },
  "version": 1
