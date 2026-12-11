@@ -408,6 +408,26 @@
     "https://www.anetva.org/oferta-de-empleo/tecnico-vertical-4/"
    ]
   },
+  "01fea6f1a8": {
+   "city": "eysines",
+   "co": "a2n",
+   "company": "A2N",
+   "country": "France",
+   "first_seen": "2026-12-11",
+   "last_reported": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "location": "Eysines (33)",
+   "posted": "2026-12-02",
+   "reports": [
+    "2026-12-11"
+   ],
+   "status": "active",
+   "ti": "laveur de vitre",
+   "title": "Laveur de vitre H/F",
+   "urls": [
+    "https://to.indeed.com/aa9x7yysmkqj"
+   ]
+  },
   "0208100ff3": {
    "city": "clara midlands",
    "co": "various employers",
@@ -608,7 +628,7 @@
    "country": "Italy",
    "first_seen": "2026-11-19",
    "last_reported": "2026-11-19",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-11",
    "location": "Desio, Lombardia",
    "posted": "2026-11-18",
    "reports": [
@@ -618,7 +638,7 @@
    "ti": "tecnico operatore su fune",
    "title": "Tecnico Operatore su Fune",
    "urls": [
-    "https://to.indeed.com/aagfmbpgxx8f"
+    "https://to.indeed.com/aatxdmrzpgpv"
    ]
   },
   "02af8b34e5": {
@@ -852,6 +872,25 @@
    "title": "IRATA Rope Technician (Confined Spaces)",
    "urls": [
     "https://jobleads.com/gb/job/irata-rope-technician-confined-spaces--blackpool--e92c57c17337539141bd53463409815d8"
+   ]
+  },
+  "0381286ef9": {
+   "city": "",
+   "co": "unknown anetva job board listing",
+   "company": "unknown (Anetva job board listing)",
+   "country": "Spain",
+   "first_seen": "2026-12-11",
+   "last_reported": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "location": "Spain",
+   "reports": [
+    "2026-12-11"
+   ],
+   "status": "active",
+   "ti": "operario en trabajos verticales con conocimientos de albanileria instalacion de canalones fachadas lineas de vida etc",
+   "title": "Operario en Trabajos Verticales (con conocimientos de albañilería, instalación de canalones, fachadas, líneas de vida, etc)",
+   "urls": [
+    "https://www.anetva.org/oferta-de-empleo/operario-en-trabajos-verticales-con-conocimientos-de-albanileria-instalacion-de-canalones-fachadas-lineas-de-vida-etc/"
    ]
   },
   "03913e9f8d": {
@@ -1408,6 +1447,25 @@
    "title": "Albañil en trabajos verticales en Valencia",
    "urls": [
     "https://www.anetva.org/oferta-de-empleo/albanil-en-trabajos-verticales-en-valencia/"
+   ]
+  },
+  "063b4aa198": {
+   "city": "",
+   "co": "unknown anetva job board listing",
+   "company": "unknown (Anetva job board listing)",
+   "country": "Spain",
+   "first_seen": "2026-12-11",
+   "last_reported": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "location": "Spain",
+   "reports": [
+    "2026-12-11"
+   ],
+   "status": "active",
+   "ti": "tecnicos en trabajos verticales",
+   "title": "Técnicos en Trabajos Verticales",
+   "urls": [
+    "https://www.anetva.org/oferta-de-empleo/tecnicos-en-trabajos-verticales-38/"
    ]
   },
   "064308b2f9": {
@@ -2610,7 +2668,7 @@
    },
    "first_seen": "2026-08-06",
    "last_reported": "2026-10-11",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "location": "Dovre, Norway",
    "posted": "2026-05-21",
    "reports": [
@@ -3614,6 +3672,25 @@
     "https://to.indeed.com/aajfbqbj7bht"
    ]
   },
+  "0f8e20f452": {
+   "city": "",
+   "co": "unknown anetva job board listing",
+   "company": "unknown (Anetva job board listing)",
+   "country": "Spain",
+   "first_seen": "2026-12-11",
+   "last_reported": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "location": "Spain",
+   "reports": [
+    "2026-12-11"
+   ],
+   "status": "active",
+   "ti": "especialista trabajos verticales obra civil",
+   "title": "Especialista trabajos verticales obra civil",
+   "urls": [
+    "https://www.anetva.org/oferta-de-empleo/especialista-trabajos-verticales-obra-civil-2/"
+   ]
+  },
   "0f96e36752": {
    "city": "tomino",
    "co": "unspecified infojobs",
@@ -4377,6 +4454,26 @@
    "title": "Rope Access Technician Level I (BNL Altrad Services)",
    "urls": [
     "https://bnlaltradservices.recruitee.com/o/rope-access-technician-irata-1-4?lang=en"
+   ]
+  },
+  "1278d31416": {
+   "city": "paris",
+   "co": "makko",
+   "company": "makko",
+   "country": "France",
+   "first_seen": "2026-12-11",
+   "last_reported": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "location": "Paris (75)",
+   "posted": "2026-12-02",
+   "reports": [
+    "2026-12-11"
+   ],
+   "status": "active",
+   "ti": "laveur euse de vitres",
+   "title": "Laveur(euse) de vitres (H/F)",
+   "urls": [
+    "https://to.indeed.com/aamfhdjmpwm2"
    ]
   },
   "1279d7a7ad": {
@@ -5860,7 +5957,7 @@
    "country": "Germany",
    "first_seen": "2026-08-08",
    "last_reported": "2026-09-07",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "location": "Hamburg",
    "posted": "2026-02-27",
    "reports": [
@@ -5877,7 +5974,7 @@
    "ti": "vollzeit kletterer industriekletterer",
    "title": "Vollzeit-Kletterer/Industriekletterer",
    "urls": [
-    "https://to.indeed.com/aajd42x79cyk"
+    "https://to.indeed.com/aaw6vsr4vb4b"
    ]
   },
   "1798dab2a7": {
@@ -6094,7 +6191,7 @@
   "18040637c1": {
    "city": "",
    "co": "langset rope access",
-   "company": "Langset Rope Access AS",
+   "company": "Langset Rope Access",
    "country": "Norway",
    "excluded": {
     "date": "2026-11-27",
@@ -6102,7 +6199,7 @@
    },
    "first_seen": "2026-10-04",
    "last_reported": "2026-10-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "location": "Norway",
    "reports": [
     "2026-10-04"
@@ -6907,7 +7004,7 @@
    "country": "Norway",
    "first_seen": "2026-09-24",
    "last_reported": "2026-09-24",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "location": "Norway",
    "reports": [
     "2026-09-24"
@@ -7463,6 +7560,25 @@
    "title": "Scaffolder for Offshore Project in Germany",
    "urls": [
     "https://jobdanmark.dk/job/scaffolder-for-offshore-project-in-germany"
+   ]
+  },
+  "1dc3f9033d": {
+   "city": "amora",
+   "co": "unknown olx listing",
+   "company": "unknown (OLX listing)",
+   "country": "Portugal",
+   "first_seen": "2026-12-11",
+   "last_reported": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "location": "Amora, Portugal",
+   "reports": [
+    "2026-12-11"
+   ],
+   "status": "active",
+   "ti": "alpinista industrial projetos nos eua",
+   "title": "Alpinista Industrial - Projetos nos EUA",
+   "urls": [
+    "https://www.olx.pt/anuncio/emprego/alpinista-industrial-projetos-nos-eua-IDJ8RnL.html"
    ]
   },
   "1dc9e2aba6": {
@@ -10520,6 +10636,25 @@
     "https://uk.linkedin.com/jobs/view/marquee-rigger-at-marquee-the-events-ltd-4211602037"
    ]
   },
+  "2a60383764": {
+   "city": "barcelona",
+   "co": "unknown anetva job board listing",
+   "company": "unknown (Anetva job board listing)",
+   "country": "Spain",
+   "first_seen": "2026-12-11",
+   "last_reported": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "location": "Barcelona, Spain",
+   "reports": [
+    "2026-12-11"
+   ],
+   "status": "active",
+   "ti": "albanil en trabajos verticales en barcelona",
+   "title": "Albañil en trabajos verticales en Barcelona",
+   "urls": [
+    "https://www.anetva.org/oferta-de-empleo/albanil-en-trabajos-verticales-en-barcelona/"
+   ]
+  },
   "2a8fa952c1": {
    "city": "pisa",
    "co": "acrobatica",
@@ -10707,8 +10842,8 @@
    "country": "Germany",
    "first_seen": "2026-08-09",
    "last_reported": "2026-12-05",
-   "last_seen": "2026-12-09",
-   "location": "Aachen",
+   "last_seen": "2026-12-11",
+   "location": "Aachen, Germany",
    "posted": "2026-02-26",
    "reports": [
     "2026-08-09",
@@ -12927,6 +13062,26 @@
    "title": "Albañil en trabajos verticales en Valencia",
    "urls": [
     "https://www.anetva.org/oferta-de-empleo/albanil-en-trabajos-verticales-en-valencia/"
+   ]
+  },
+  "33a1aa7b35": {
+   "city": "bordeaux",
+   "co": "opali",
+   "company": "OPALI",
+   "country": "France",
+   "first_seen": "2026-12-11",
+   "last_reported": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "location": "Bordeaux (33)",
+   "posted": "2026-12-02",
+   "reports": [
+    "2026-12-11"
+   ],
+   "status": "active",
+   "ti": "laveur de vitres",
+   "title": "Laveur de Vitres (H/F)",
+   "urls": [
+    "https://to.indeed.com/aa6lzzkrhks9"
    ]
   },
   "33c80b6f8a": {
@@ -15780,7 +15935,7 @@
    "country": "Portugal",
    "first_seen": "2026-09-21",
    "last_reported": "2026-10-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "location": "Lisboa",
    "posted": "2026-09-11",
    "reports": [
@@ -15796,7 +15951,7 @@
    "ti": "pedreiros e pintores de alturas trabalhos em rapel",
    "title": "Pedreiros e Pintores de Alturas / Trabalhos em Rapel (M/F)",
    "urls": [
-    "https://to.indeed.com/aayplbv96gvn"
+    "https://to.indeed.com/aa72qtr99z8t"
    ]
   },
   "417dc3785e": {
@@ -17135,7 +17290,7 @@
    "country": "Norway",
    "first_seen": "2026-10-18",
    "last_reported": "2026-12-10",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "location": "Norway",
    "reports": [
     "2026-10-18",
@@ -19483,7 +19638,7 @@
    "country": "Norway",
    "first_seen": "2026-10-12",
    "last_reported": "2026-10-12",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "location": "Norway",
    "reports": [
     "2026-10-12"
@@ -20843,6 +20998,25 @@
    "title": "Albañil en trabajos verticales",
    "urls": [
     "https://es.jooble.org/jdp/-8813680378135616876"
+   ]
+  },
+  "5580d8e55d": {
+   "city": "",
+   "co": "unknown anetva job board listing",
+   "company": "unknown (Anetva job board listing)",
+   "country": "Spain",
+   "first_seen": "2026-12-11",
+   "last_reported": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "location": "Spain",
+   "reports": [
+    "2026-12-11"
+   ],
+   "status": "active",
+   "ti": "tecnico en trabajos verticales con cualificacion anetva irata nivel 3",
+   "title": "Técnico en Trabajos Verticales con cualificación ANETVA/IRATA nivel 3",
+   "urls": [
+    "https://www.anetva.org/oferta-de-empleo/tecnico-en-trabajos-verticales-con-cualificacion-anetva-irata-nivel-3/"
    ]
   },
   "5590778cad": {
@@ -23230,20 +23404,20 @@
    "company": "Vertical Torino s.a.s.",
    "country": "Italy",
    "excluded": {
-    "date": "2026-11-27",
-    "reason": "off-topic (title has no rope/height-access signal)"
+    "date": "2026-12-11",
+    "reason": "likely stale (posted 381d ago, could not confirm still open)"
    },
    "first_seen": "2026-11-27",
    "last_reported": null,
-   "last_seen": "2026-11-27",
-   "location": "Torino",
+   "last_seen": "2026-12-11",
+   "location": "Torino, Piemonte",
    "posted": "2025-11-25",
    "reports": [],
    "status": "active",
    "ti": "geometra impiegato tecnico",
    "title": "Geometra - Impiegato Tecnico",
    "urls": [
-    "https://to.indeed.com/aahbc97qxck4"
+    "https://to.indeed.com/aag8x86hph7y"
    ]
   },
   "5ef407dc40": {
@@ -25123,20 +25297,20 @@
    "company": "Acrobatica",
    "country": "Italy",
    "excluded": {
-    "date": "2026-11-27",
-    "reason": "likely stale (posted 220d ago, could not confirm still open)"
+    "date": "2026-12-11",
+    "reason": "likely stale (posted 234d ago, could not confirm still open)"
    },
    "first_seen": "2026-11-19",
    "last_reported": null,
-   "last_seen": "2026-11-27",
-   "location": "Monza",
+   "last_seen": "2026-12-11",
+   "location": "Monza, Lombardia",
    "posted": "2026-04-21",
    "reports": [],
    "status": "active",
    "ti": "tecnico commerciale monza",
    "title": "Tecnico Commerciale Monza",
    "urls": [
-    "https://to.indeed.com/aam2zvjgyt6j"
+    "https://to.indeed.com/aatjfgvy9wqh"
    ]
   },
   "6787cd94ba": {
@@ -27460,20 +27634,20 @@
    "company": "Acrobatica",
    "country": "Italy",
    "excluded": {
-    "date": "2026-11-27",
-    "reason": "likely stale (posted 116d ago, could not confirm still open)"
+    "date": "2026-12-11",
+    "reason": "likely stale (posted 130d ago, could not confirm still open)"
    },
    "first_seen": "2026-11-27",
    "last_reported": null,
-   "last_seen": "2026-11-27",
-   "location": "Torino (Chieri)",
+   "last_seen": "2026-12-11",
+   "location": "Torino, Piemonte",
    "posted": "2026-08-03",
    "reports": [],
    "status": "active",
    "ti": "consulente commerciale chieri",
    "title": "Consulente Commerciale - Chieri",
    "urls": [
-    "https://to.indeed.com/aakjgpfpsnrk"
+    "https://to.indeed.com/aarxpkz92kyx"
    ]
   },
   "70eb422b0e": {
@@ -27677,7 +27851,7 @@
    "country": "France",
    "first_seen": "2026-11-24",
    "last_reported": "2026-11-24",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "location": "Marseille (13)",
    "posted": "2026-11-20",
    "reports": [
@@ -27687,7 +27861,7 @@
    "ti": "cordiste",
    "title": "Cordiste (H/F)",
    "urls": [
-    "https://to.indeed.com/aatqlxy4hjzz"
+    "https://to.indeed.com/aagmtnzhct9n"
    ]
   },
   "71d0b291bc": {
@@ -28112,7 +28286,7 @@
    },
    "first_seen": "2026-08-05",
    "last_reported": "2026-10-19",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "location": "Bois-Colombes (92)",
    "posted": "2026-10-07",
    "reports": [
@@ -28123,7 +28297,7 @@
    "ti": "charge d affaires cordiste",
    "title": "Chargé d'affaires cordiste H/F",
    "urls": [
-    "https://to.indeed.com/aaszvjq9bjkr"
+    "https://to.indeed.com/aagxvz6m9gvr"
    ]
   },
   "73d8fbed65": {
@@ -28133,7 +28307,7 @@
    "country": "Norway",
    "first_seen": "2026-10-22",
    "last_reported": "2026-10-22",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "location": "Norway",
    "reports": [
     "2026-10-22"
@@ -29048,7 +29222,7 @@
    "country": "France",
    "first_seen": "2026-10-16",
    "last_reported": "2026-10-16",
-   "last_seen": "2026-12-04",
+   "last_seen": "2026-12-11",
    "location": "Lyon (69)",
    "posted": "2026-10-07",
    "reports": [
@@ -29058,7 +29232,7 @@
    "ti": "cordiste",
    "title": "Cordiste H/F/X",
    "urls": [
-    "https://to.indeed.com/aa8nynl9zzgy"
+    "https://to.indeed.com/aakt62ycbyql"
    ]
   },
   "7758a3be71": {
@@ -30549,7 +30723,7 @@
    "country": "France",
    "first_seen": "2026-11-16",
    "last_reported": "2026-11-16",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-11",
    "location": "Saint-Fons (69)",
    "posted": "2026-11-16",
    "reports": [
@@ -30559,7 +30733,7 @@
    "ti": "technicien cordiste",
    "title": "Technicien cordiste H/F",
    "urls": [
-    "https://to.indeed.com/aa4b468jzfs9"
+    "https://to.indeed.com/aa6jd2vz7yw6"
    ]
   },
   "7e009130f7": {
@@ -30720,7 +30894,7 @@
    "country": "France",
    "first_seen": "2026-08-10",
    "last_reported": "2026-10-02",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-11",
    "location": "Bordeaux (33)",
    "posted": "2026-03-04",
    "reports": [
@@ -30733,7 +30907,7 @@
    "ti": "cordiste cqp 2",
    "title": "Cordiste CQP 2 (H/F)",
    "urls": [
-    "https://to.indeed.com/aavy2j6qxqxt",
+    "https://to.indeed.com/aarphrr4hw2l",
     "https://carriere.altradendel.com/jobs/7039426-cordiste-cqp-2-h-f"
    ]
   },
@@ -31579,7 +31753,7 @@
    "country": "France",
    "first_seen": "2026-08-06",
    "last_reported": "2026-11-21",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "location": "Marseille (13)",
    "posted": "2026-11-20",
    "reports": [
@@ -31592,7 +31766,7 @@
    "ti": "cordiste couvreur",
    "title": "Cordiste Couvreur (H/F)",
    "urls": [
-    "https://to.indeed.com/aav6tybwfvx2"
+    "https://to.indeed.com/aarcyj7qtvdq"
    ]
   },
   "81cf3a96a5": {
@@ -32828,20 +33002,20 @@
    "company": "Acrobatica",
    "country": "Italy",
    "excluded": {
-    "date": "2026-11-27",
-    "reason": "likely stale (posted 272d ago, could not confirm still open)"
+    "date": "2026-12-11",
+    "reason": "likely stale (posted 286d ago, could not confirm still open)"
    },
    "first_seen": "2026-11-19",
    "last_reported": null,
-   "last_seen": "2026-11-27",
-   "location": "Milano",
+   "last_seen": "2026-12-11",
+   "location": "Milano, Lombardia",
    "posted": "2026-02-28",
    "reports": [],
    "status": "active",
    "ti": "tecnico commerciale milano",
    "title": "Tecnico Commerciale Milano",
    "urls": [
-    "https://to.indeed.com/aam69pxnk8cm"
+    "https://to.indeed.com/aamxjm9wmd9n"
    ]
   },
   "8725833694": {
@@ -38799,7 +38973,7 @@
    "country": "Germany",
    "first_seen": "2026-10-27",
    "last_reported": "2026-10-27",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-11",
    "location": "Bremen",
    "posted": "2026-10-26",
    "reports": [
@@ -38809,7 +38983,7 @@
    "ti": "industriekletterer hohenarbeiter",
    "title": "Industriekletterer / Höhenarbeiter (w/m/d)",
    "urls": [
-    "https://to.indeed.com/aahqftv49sph"
+    "https://to.indeed.com/aarhy8nt2tyf"
    ]
   },
   "a1e097910f": {
@@ -39628,7 +39802,7 @@
    "country": "Italy",
    "first_seen": "2026-08-09",
    "last_reported": "2026-10-04",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-11",
    "location": "Roma, Lazio",
    "posted": "2025-09-18",
    "reports": [
@@ -39645,7 +39819,7 @@
    "ti": "operatore su fune",
    "title": "OPERATORE SU FUNE",
    "urls": [
-    "https://to.indeed.com/aawzrzv72lrc",
+    "https://to.indeed.com/aafkw9ys6nt8",
     "https://it.bebee.com/job/ca46ddb38ea072fe5e4065935c58e8ea",
     "https://it.trabajo.org/offerta-3815-2c7033d7b88069a808f3c9eab1c223e9"
    ]
@@ -44553,8 +44727,8 @@
    "country": "Spain",
    "first_seen": "2026-08-05",
    "last_reported": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "location": "Madrid",
+   "last_seen": "2026-12-11",
+   "location": "Madrid, Madrid provincia",
    "posted": "2026-12-09",
    "reports": [
     "2026-08-05",
@@ -44568,7 +44742,7 @@
    "ti": "operario a de trabajos en altura",
    "title": "Operario/a de trabajos en altura",
    "urls": [
-    "https://to.indeed.com/aayc6lzlqxnl"
+    "https://to.indeed.com/aalk7h8jvk9m"
    ]
   },
   "b9d4094394": {
@@ -46679,7 +46853,7 @@
    },
    "first_seen": "2026-10-04",
    "last_reported": "2026-10-04",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "location": "Norway",
    "reports": [
     "2026-10-04"
@@ -47845,8 +48019,8 @@
    "country": "United Kingdom",
    "first_seen": "2026-10-14",
    "last_reported": "2026-10-15",
-   "last_seen": "2026-12-09",
-   "location": "Liverpool Bay (offshore)",
+   "last_seen": "2026-12-11",
+   "location": "Liverpool Bay, United Kingdom",
    "posted": "2026-07-07",
    "reports": [
     "2026-10-15"
@@ -49212,8 +49386,8 @@
    "country": "Germany",
    "first_seen": "2026-10-16",
    "last_reported": "2026-10-16",
-   "last_seen": "2026-12-09",
-   "location": "Rostock",
+   "last_seen": "2026-12-11",
+   "location": "Rostock, Germany",
    "posted": "2026-08-14",
    "reports": [
     "2026-10-16"
@@ -49892,7 +50066,7 @@
    "country": "Italy",
    "first_seen": "2026-08-24",
    "last_reported": "2026-08-24",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-11",
    "location": "Roma, Lazio",
    "posted": "2026-08-04",
    "reports": [
@@ -49902,7 +50076,7 @@
    "ti": "operatore trice su fune",
    "title": "Operatore/trice su fune",
    "urls": [
-    "https://to.indeed.com/aa2czlqxrlsn"
+    "https://to.indeed.com/aah86xvtv4tk"
    ]
   },
   "ce51a3470c": {
@@ -50358,12 +50532,12 @@
    "company": "KAM RH for GSF Mercure Lyon Sud",
    "country": "France",
    "excluded": {
-    "date": "2026-11-27",
-    "reason": "off-topic (judged by search run)"
+    "date": "2026-12-11",
+    "reason": "likely stale (posted 158d ago, could not confirm still open)"
    },
    "first_seen": "2026-11-16",
    "last_reported": null,
-   "last_seen": "2026-11-27",
+   "last_seen": "2026-12-11",
    "location": "Vienne (38)",
    "posted": "2026-07-06",
    "reports": [],
@@ -50371,7 +50545,7 @@
    "ti": "agent laveur de vitres et polyvalent",
    "title": "AGENT LAVEUR DE VITRES ET POLYVALENT H/F",
    "urls": [
-    "https://to.indeed.com/aa87n8fh8tkt"
+    "https://to.indeed.com/aa824p6jyxtp"
    ]
   },
   "d08b36654d": {
@@ -51405,8 +51579,8 @@
    "country": "Germany",
    "first_seen": "2026-10-11",
    "last_reported": "2026-11-06",
-   "last_seen": "2026-12-07",
-   "location": "Mönchengladbach",
+   "last_seen": "2026-12-11",
+   "location": "Mönchengladbach, Germany",
    "posted": "2026-10-31",
    "reports": [
     "2026-10-11",
@@ -51414,7 +51588,7 @@
    ],
    "status": "active",
    "ti": "industriekletterer in vollzeit gesucht",
-   "title": "Industriekletterer (m/w/d) in Vollzeit gesucht!",
+   "title": "Industriekletterer (m/w/d) in Vollzeit gesucht",
    "urls": [
     "https://www.stepstone.de/stellenangebote--Industriekletterer-m-w-d-in-Vollzeit-gesucht-Moenchengladbach-Vogtmann-Montage-Klettertechnik-e-K--14076960-inline.html"
    ]
@@ -53428,7 +53602,7 @@
    },
    "first_seen": "2026-08-08",
    "last_reported": "2026-10-11",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "location": "Norway",
    "reports": [
     "2026-08-08",
@@ -57201,20 +57375,20 @@
    "company": "Acrobatica",
    "country": "Italy",
    "excluded": {
-    "date": "2026-11-27",
-    "reason": "likely stale (posted 270d ago, could not confirm still open)"
+    "date": "2026-12-11",
+    "reason": "likely stale (posted 284d ago, could not confirm still open)"
    },
    "first_seen": "2026-10-20",
    "last_reported": null,
-   "last_seen": "2026-11-27",
-   "location": "Roma",
+   "last_seen": "2026-12-11",
+   "location": "Roma, Lazio",
    "posted": "2026-03-02",
    "reports": [],
    "status": "active",
    "ti": "tecnico commerciale roma",
    "title": "Tecnico Commerciale Roma",
    "urls": [
-    "https://to.indeed.com/aahvd22lxxsz"
+    "https://to.indeed.com/aawg6ldgdxxs"
    ]
   },
   "ef6a8ec1f3": {
@@ -61013,7 +61187,7 @@
   }
  },
  "meta": {
-  "last_run": "2026-12-10",
+  "last_run": "2026-12-11",
   "migrated_from": "seen_jobs.json"
  },
  "version": 1
