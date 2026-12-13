@@ -2266,6 +2266,25 @@
     "https://uk.linkedin.com/jobs/view/geotechnical-rope-access-technician-at-vertical-access-ltd-4286913823"
    ]
   },
+  "0960888812": {
+   "city": "esbjerg",
+   "co": "unspecified jobsearchdk listing",
+   "company": "unspecified (jobsearch.dk listing)",
+   "country": "Denmark",
+   "first_seen": "2026-12-13",
+   "last_reported": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "location": "Esbjerg",
+   "reports": [
+    "2026-12-13"
+   ],
+   "status": "active",
+   "ti": "rope access coordinator",
+   "title": "Rope access coordinator",
+   "urls": [
+    "https://jobsearch.dk/oevrige/esbjerg/1479630"
+   ]
+  },
   "099940794c": {
    "city": "",
    "co": "unspecified findajobdwpgovuk listing",
@@ -2471,11 +2490,12 @@
    "company": "unspecified (jobdanmark.dk listing)",
    "country": "Denmark",
    "first_seen": "2026-11-18",
-   "last_reported": "2026-11-18",
-   "last_seen": "2026-11-18",
-   "location": "Esbjerg",
+   "last_reported": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "location": "Denmark",
    "reports": [
-    "2026-11-18"
+    "2026-11-18",
+    "2026-12-13"
    ],
    "status": "active",
    "ti": "multiskilled rope access inspector",
@@ -5955,7 +5975,7 @@
    "country": "France",
    "first_seen": "2026-12-02",
    "last_reported": "2026-12-02",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "location": "Nantes (44)",
    "posted": "2026-11-27",
    "reports": [
@@ -5965,7 +5985,7 @@
    "ti": "cordiste",
    "title": "Cordiste H/F/X",
    "urls": [
-    "https://to.indeed.com/aarcchf7hdvd"
+    "https://to.indeed.com/aa8gjcgmj64d"
    ]
   },
   "178edf9587": {
@@ -5996,7 +6016,7 @@
    "country": "Germany",
    "first_seen": "2026-08-08",
    "last_reported": "2026-09-07",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "location": "Hamburg",
    "posted": "2026-02-27",
    "reports": [
@@ -6013,7 +6033,7 @@
    "ti": "vollzeit kletterer industriekletterer",
    "title": "Vollzeit-Kletterer/Industriekletterer",
    "urls": [
-    "https://to.indeed.com/aax2728fnfh9"
+    "https://to.indeed.com/aakqwm2dry2y"
    ]
   },
   "1798dab2a7": {
@@ -6228,9 +6248,9 @@
    ]
   },
   "18040637c1": {
-   "city": "",
+   "city": "bergen",
    "co": "langset rope access",
-   "company": "Langset Rope Access",
+   "company": "Langset Rope Access AS",
    "country": "Norway",
    "excluded": {
     "date": "2026-11-27",
@@ -6238,8 +6258,8 @@
    },
    "first_seen": "2026-10-04",
    "last_reported": "2026-10-04",
-   "last_seen": "2026-12-11",
-   "location": "Norway",
+   "last_seen": "2026-12-13",
+   "location": "Bergen",
    "reports": [
     "2026-10-04"
    ],
@@ -9562,6 +9582,26 @@
     "https://to.indeed.com/aagwhtzv97sz"
    ]
   },
+  "2637693b02": {
+   "city": "vigneux de bretagne",
+   "co": "altitude services ile france",
+   "company": "ALTITUDE SERVICES ILE DE FRANCE",
+   "country": "France",
+   "first_seen": "2026-12-13",
+   "last_reported": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "location": "Vigneux-de-Bretagne (44)",
+   "posted": "2026-12-10",
+   "reports": [
+    "2026-12-13"
+   ],
+   "status": "active",
+   "ti": "chef d equipe cordistes btp",
+   "title": "Chef d'équipe cordistes BTP (H/F)",
+   "urls": [
+    "https://to.indeed.com/aalmtw7wtzm6"
+   ]
+  },
   "2639f27755": {
    "city": "london",
    "co": "alpha access",
@@ -9569,7 +9609,7 @@
    "country": "United Kingdom",
    "first_seen": "2026-11-17",
    "last_reported": "2026-11-17",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "location": "London",
    "posted": "2026-11-17",
    "reports": [
@@ -9579,7 +9619,7 @@
    "ti": "multi trade building maintenance technician irata level 2 level 3",
    "title": "Multi-Trade Building Maintenance Technician (IRATA Level 2 / Level 3)",
    "urls": [
-    "https://to.indeed.com/aazf2xdfdkcg"
+    "https://to.indeed.com/aafrgklq9dhp"
    ]
   },
   "26493f6f9a": {
@@ -10881,7 +10921,7 @@
    "country": "Germany",
    "first_seen": "2026-08-09",
    "last_reported": "2026-12-05",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "location": "Aachen",
    "posted": "2026-02-26",
    "reports": [
@@ -15974,7 +16014,7 @@
    "country": "Portugal",
    "first_seen": "2026-09-21",
    "last_reported": "2026-10-09",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "location": "Lisboa",
    "posted": "2026-09-11",
    "reports": [
@@ -15990,7 +16030,7 @@
    "ti": "pedreiros e pintores de alturas trabalhos em rapel",
    "title": "Pedreiros e Pintores de Alturas / Trabalhos em Rapel (M/F)",
    "urls": [
-    "https://to.indeed.com/aajfplc7pc9y"
+    "https://to.indeed.com/aa7wr7kgpprc"
    ]
   },
   "417dc3785e": {
@@ -17323,14 +17363,14 @@
    ]
   },
   "47094b4725": {
-   "city": "",
+   "city": "bergen",
    "co": "odfjell energy",
    "company": "Odfjell Energy",
    "country": "Norway",
    "first_seen": "2026-10-18",
    "last_reported": "2026-12-10",
-   "last_seen": "2026-12-11",
-   "location": "Norway",
+   "last_seen": "2026-12-13",
+   "location": "Bergen",
    "reports": [
     "2026-10-18",
     "2026-11-15",
@@ -19343,7 +19383,7 @@
    "country": "France",
    "first_seen": "2026-08-19",
    "last_reported": "2026-10-04",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "location": "Paris (75)",
    "posted": "2025-09-23",
    "reports": [
@@ -19360,7 +19400,7 @@
    "ti": "cordiste urbain cqp1 cqp2 catc",
    "title": "Cordiste urbain CQP1 / CQP2 / CATC (H/F)",
    "urls": [
-    "https://to.indeed.com/aa96ml8v2l22"
+    "https://to.indeed.com/aanhrqhwglfx"
    ]
   },
   "4f614bc5b2": {
@@ -21568,7 +21608,7 @@
    "country": "Ireland",
    "first_seen": "2026-10-06",
    "last_reported": "2026-10-06",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-13",
    "location": "Dublin",
    "posted": "2026-08-24",
    "reports": [
@@ -21576,7 +21616,7 @@
    ],
    "status": "active",
    "ti": "rope access technician industrial cleaning",
-   "title": "Rope Access Technician (Industrial Cleaning)",
+   "title": "Rope Access Technician - Industrial Cleaning",
    "urls": [
     "https://careers.bidvestnoonan.com/vacancies/24279/rope-access-technician--industrial-cleaning.html",
     "https://www.ziprecruiter.ie/jobs/583320040-rope-access-technician-industrial-cleaning-at-bidvest-noonan"
@@ -22186,7 +22226,7 @@
    "country": "Germany",
    "first_seen": "2026-11-24",
    "last_reported": "2026-11-24",
-   "last_seen": "2026-11-29",
+   "last_seen": "2026-12-13",
    "location": "Germany",
    "reports": [
     "2026-11-24"
@@ -24640,7 +24680,7 @@
    "country": "United Kingdom",
    "first_seen": "2026-11-17",
    "last_reported": "2026-11-17",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "location": "London",
    "posted": "2026-11-17",
    "reports": [
@@ -24650,7 +24690,7 @@
    "ti": "level 3 irata rope access technician window cleaning",
    "title": "Level 3 IRATA Rope Access Technician – Window Cleaning",
    "urls": [
-    "https://to.indeed.com/aazwlbtqrdcr"
+    "https://to.indeed.com/aavs4p78xhdm"
    ]
   },
   "63be41a027": {
@@ -28383,8 +28423,8 @@
    },
    "first_seen": "2026-08-05",
    "last_reported": "2026-10-19",
-   "last_seen": "2026-12-12",
-   "location": "Bois-Colombes",
+   "last_seen": "2026-12-13",
+   "location": "Bois-Colombes (92)",
    "posted": "2026-10-07",
    "reports": [
     "2026-08-05",
@@ -28394,7 +28434,7 @@
    "ti": "charge d affaires cordiste",
    "title": "Chargé d'affaires cordiste H/F",
    "urls": [
-    "https://to.indeed.com/aayqf8rmcm2s"
+    "https://to.indeed.com/aa8xk6wcp84n"
    ]
   },
   "73d8fbed65": {
@@ -28530,6 +28570,25 @@
    "title": "Experienced Arborist",
    "urls": [
     "https://karrierestart.no/ledig-stilling/2987571"
+   ]
+  },
+  "745b2ea34e": {
+   "city": "",
+   "co": "unspecified jobindexdk listing",
+   "company": "unspecified (jobindex.dk listing)",
+   "country": "Denmark",
+   "first_seen": "2026-12-13",
+   "last_reported": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "location": "Denmark",
+   "reports": [
+    "2026-12-13"
+   ],
+   "status": "active",
+   "ti": "rope access project lead",
+   "title": "Rope Access Project Lead",
+   "urls": [
+    "https://www.jobindex.dk/jobannonce/r12498616/rope-access-project-lead"
    ]
   },
   "74d62d0c1f": {
@@ -29031,7 +29090,7 @@
    "country": "United Kingdom",
    "first_seen": "2026-08-05",
    "last_reported": "2026-11-24",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "location": "Hatfield",
    "posted": "2026-11-24",
    "reports": [
@@ -29056,7 +29115,7 @@
    "ti": "abseiler",
    "title": "Abseiler",
    "urls": [
-    "https://to.indeed.com/aac76wfjxfr6"
+    "https://to.indeed.com/aalvv76kqzrf"
    ]
   },
   "76a2495ea9": {
@@ -35723,7 +35782,7 @@
    "country": "Ireland",
    "first_seen": "2026-12-08",
    "last_reported": "2026-12-08",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-13",
    "location": "Dublin, County Dublin",
    "posted": "2026-12-08",
    "reports": [
@@ -35733,7 +35792,7 @@
    "ti": "complex blade repair lead technicians blade team uk onshore",
    "title": "Complex Blade Repair Lead Technicians | Blade Team | UK Onshore",
    "urls": [
-    "https://to.indeed.com/aa2jd24lzmcj"
+    "https://to.indeed.com/aanf42wzxncv"
    ]
   },
   "929b36a9a1": {
@@ -36538,6 +36597,25 @@
    "title": "Vollzeit-Kletterer/Industriekletterer",
    "urls": [
     "https://to.indeed.com/aanmdymkm9dw"
+   ]
+  },
+  "95462025a9": {
+   "city": "",
+   "co": "unspecified jobindexdk listing",
+   "company": "unspecified (jobindex.dk listing)",
+   "country": "Denmark",
+   "first_seen": "2026-12-13",
+   "last_reported": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "location": "Denmark",
+   "reports": [
+    "2026-12-13"
+   ],
+   "status": "active",
+   "ti": "rope access technician",
+   "title": "Rope Access Technician",
+   "urls": [
+    "https://www.jobindex.dk/jobannonce/r12448447/rope-access-technician"
    ]
   },
   "955ef3ed1b": {
@@ -39089,7 +39167,7 @@
    "country": "Germany",
    "first_seen": "2026-10-27",
    "last_reported": "2026-10-27",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "location": "Bremen",
    "posted": "2026-10-26",
    "reports": [
@@ -39099,7 +39177,7 @@
    "ti": "industriekletterer hohenarbeiter",
    "title": "Industriekletterer / Höhenarbeiter (w/m/d)",
    "urls": [
-    "https://to.indeed.com/aasd87k4bzsm"
+    "https://to.indeed.com/aa88yhgrjkhm"
    ]
   },
   "a1e097910f": {
@@ -44863,8 +44941,8 @@
    "country": "Spain",
    "first_seen": "2026-08-05",
    "last_reported": "2026-12-09",
-   "last_seen": "2026-12-12",
-   "location": "Madrid",
+   "last_seen": "2026-12-13",
+   "location": "Madrid, Madrid provincia",
    "posted": "2026-12-09",
    "reports": [
     "2026-08-05",
@@ -44878,7 +44956,7 @@
    "ti": "operario a de trabajos en altura",
    "title": "Operario/a de trabajos en altura",
    "urls": [
-    "https://to.indeed.com/aaqdmc2vhf9z"
+    "https://to.indeed.com/aanrjgf4bgfb"
    ]
   },
   "b9d4094394": {
@@ -46877,6 +46955,26 @@
    "title": "Rigger-Monteur",
    "urls": [
     "https://to.indeed.com/aarnzwcw9cs4"
+   ]
+  },
+  "c1caaf6f0d": {
+   "city": "marseille",
+   "co": "acrobatica",
+   "company": "Acrobatica",
+   "country": "France",
+   "first_seen": "2026-12-13",
+   "last_reported": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "location": "Marseille (13)",
+   "posted": "2026-12-11",
+   "reports": [
+    "2026-12-13"
+   ],
+   "status": "active",
+   "ti": "cordiste urbain cqp cordiste initial catc",
+   "title": "Cordiste urbain - CQP Cordiste initial / CATC (H/F)",
+   "urls": [
+    "https://to.indeed.com/aa9jx7m4pg6y"
    ]
   },
   "c1d5ea19a8": {
@@ -49522,7 +49620,7 @@
    "country": "Germany",
    "first_seen": "2026-10-16",
    "last_reported": "2026-10-16",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "location": "Rostock",
    "posted": "2026-08-14",
    "reports": [
@@ -51735,8 +51833,8 @@
    "country": "Germany",
    "first_seen": "2026-10-11",
    "last_reported": "2026-11-06",
-   "last_seen": "2026-12-11",
-   "location": "Mönchengladbach, Germany",
+   "last_seen": "2026-12-13",
+   "location": "Mönchengladbach",
    "posted": "2026-10-31",
    "reports": [
     "2026-10-11",
@@ -53578,7 +53676,7 @@
    "country": "France",
    "first_seen": "2026-08-20",
    "last_reported": "2026-09-23",
-   "last_seen": "2026-11-04",
+   "last_seen": "2026-12-13",
    "location": "Pont-Saint-Martin (44)",
    "posted": "2026-02-28",
    "reports": [
@@ -53591,7 +53689,7 @@
    "ti": "cordiste industrie urbain",
    "title": "Cordiste industrie/urbain F/H",
    "urls": [
-    "https://to.indeed.com/aaydc9wnzcdh"
+    "https://to.indeed.com/aav7qdmxtmkw"
    ]
   },
   "dde8e13b6b": {
@@ -56576,6 +56674,25 @@
    "title": "Rope Access & Fall Protection Technician (ongoing recruitment)",
    "urls": [
     "https://safereach.se/work-for-us-safereach/"
+   ]
+  },
+  "eb459e854d": {
+   "city": "bergen",
+   "co": "langset rope access",
+   "company": "Langset Rope Access AS",
+   "country": "Norway",
+   "first_seen": "2026-12-13",
+   "last_reported": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "location": "Bergen",
+   "reports": [
+    "2026-12-13"
+   ],
+   "status": "active",
+   "ti": "tilkomstteknikere open applications",
+   "title": "Tilkomstteknikere (open applications)",
+   "urls": [
+    "https://karrierestart.no/ledig-stilling/1007893"
    ]
   },
   "eb476f9761": {
@@ -60960,11 +61077,12 @@
    "company": "Bidvest Noonan",
    "country": "Ireland",
    "first_seen": "2026-11-14",
-   "last_reported": "2026-11-14",
-   "last_seen": "2026-11-14",
-   "location": "Dublin, Ireland",
+   "last_reported": "2026-12-13",
+   "last_seen": "2026-12-13",
+   "location": "Dublin",
    "reports": [
-    "2026-11-14"
+    "2026-11-14",
+    "2026-12-13"
    ],
    "status": "active",
    "ti": "industrial rope access technician level 1 2 and 3",
@@ -61382,7 +61500,7 @@
   }
  },
  "meta": {
-  "last_run": "2026-12-12",
+  "last_run": "2026-12-13",
   "migrated_from": "seen_jobs.json"
  },
  "version": 1
