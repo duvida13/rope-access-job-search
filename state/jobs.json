@@ -800,19 +800,21 @@
    "company": "Supianek Baugesellschaft mbH",
    "country": "Germany",
    "first_seen": "2026-08-21",
-   "last_reported": "2026-09-01",
-   "last_seen": "2026-09-01",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
    "location": "Hilden",
+   "posted": "2026-12-17",
    "reports": [
     "2026-08-21",
     "2026-08-31",
-    "2026-09-01"
+    "2026-09-01",
+    "2026-12-22"
    ],
    "status": "active",
    "ti": "monteur fur sanierungsprojekte im bereich windkraftanlagen",
    "title": "Monteur (m/w/d) für Sanierungsprojekte im Bereich Windkraftanlagen",
    "urls": [
-    "https://to.indeed.com/aa8zxyvcfsc2"
+    "https://to.indeed.com/aappvn8cww6f"
    ]
   },
   "0347d2a9b9": {
@@ -822,7 +824,7 @@
    "country": "France",
    "first_seen": "2026-09-30",
    "last_reported": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Paris (75)",
    "posted": "2026-12-16",
    "reports": [
@@ -834,7 +836,7 @@
    "ti": "cordiste polyvalent",
    "title": "Cordiste polyvalent H/F",
    "urls": [
-    "https://to.indeed.com/aakvff9vsxbs",
+    "https://to.indeed.com/aaqxdg7ygvgj",
     "https://candidat.francetravail.fr/offres/recherche/detail/199QGDR"
    ]
   },
@@ -2780,12 +2782,12 @@
    "company": "Høydesikring Access AS",
    "country": "Norway",
    "excluded": {
-    "date": "2026-11-27",
+    "date": "2026-12-22",
     "reason": "off-topic (title has no rope/height-access signal)"
    },
    "first_seen": "2026-08-06",
    "last_reported": "2026-10-11",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Dovre",
    "posted": "2026-05-21",
    "reports": [
@@ -5295,6 +5297,25 @@
     "https://to.indeed.com/aaf74pgk6zw8"
    ]
   },
+  "15211b49d7": {
+   "city": "stoke on trent",
+   "co": "unspecified via sonicjobs",
+   "company": "unspecified (via SonicJobs)",
+   "country": "United Kingdom",
+   "first_seen": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "Stoke-on-Trent",
+   "reports": [
+    "2026-12-22"
+   ],
+   "status": "active",
+   "ti": "safety technician fall protection systems",
+   "title": "Safety Technician - Fall Protection Systems",
+   "urls": [
+    "https://sonicjobs.com/uk/jobs/stoke-on-trent/safety-technician---fall-protection-systems-can6706c86cdcf93c548be57aad"
+   ]
+  },
   "1528704141": {
    "city": "leipzig",
    "co": "via arbeitsagentur",
@@ -6114,7 +6135,7 @@
    "country": "Germany",
    "first_seen": "2026-08-08",
    "last_reported": "2026-09-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Hamburg",
    "posted": "2026-02-27",
    "reports": [
@@ -6131,7 +6152,7 @@
    "ti": "vollzeit kletterer industriekletterer",
    "title": "Vollzeit-Kletterer/Industriekletterer",
    "urls": [
-    "https://to.indeed.com/aa4slb8qvrrp"
+    "https://to.indeed.com/aancbj7yfz76"
    ]
   },
   "1798dab2a7": {
@@ -6371,13 +6392,13 @@
    "company": "Langset Rope Access",
    "country": "Norway",
    "excluded": {
-    "date": "2026-12-14",
-    "reason": "verified closed"
+    "date": "2026-12-22",
+    "reason": "off-topic (title has no rope/height-access signal)"
    },
    "first_seen": "2026-10-04",
    "last_reported": "2026-10-04",
-   "last_seen": "2026-12-21",
-   "location": "Norway",
+   "last_seen": "2026-12-22",
+   "location": "",
    "reports": [
     "2026-10-04"
    ],
@@ -7744,6 +7765,25 @@
     "https://www.gigroup.it/offerte-lavoro-dettaglio/villar-san-costanzo-cuneo-rocciatore-addetto-a-lavori-in-fune-trasfertista/1367061/"
    ]
   },
+  "1dbd8febc8": {
+   "city": "drachten",
+   "co": "altrad bnl services",
+   "company": "Altrad BNL Services",
+   "country": "Netherlands",
+   "first_seen": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "Drachten",
+   "reports": [
+    "2026-12-22"
+   ],
+   "status": "active",
+   "ti": "rope access supervisor irata 3",
+   "title": "Rope Access Supervisor IRATA 3",
+   "urls": [
+    "https://bnlaltradservices.recruitee.com/o/rope-access-supervisor-irata-3-19?lang=en"
+   ]
+  },
   "1dbdd5734d": {
    "city": "",
    "co": "via jobdanmarkdk",
@@ -8621,6 +8661,25 @@
    "title": "Chef d'équipe cordiste (h/f)",
    "urls": [
     "https://to.indeed.com/aavnfg9vb9pv"
+   ]
+  },
+  "2163ff9182": {
+   "city": "drachten",
+   "co": "altrad bnl services",
+   "company": "Altrad BNL Services",
+   "country": "Netherlands",
+   "first_seen": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "Drachten",
+   "reports": [
+    "2026-12-22"
+   ],
+   "status": "active",
+   "ti": "uitvoerder rope access",
+   "title": "Uitvoerder Rope Access",
+   "urls": [
+    "https://bnlaltradservices.recruitee.com/o/uitvoerder-rope-access-10?lang=en"
    ]
   },
   "2177956583": {
@@ -10206,8 +10265,8 @@
    "country": "Norway",
    "first_seen": "2026-12-18",
    "last_reported": "2026-12-18",
-   "last_seen": "2026-12-21",
-   "location": "Norway (offshore)",
+   "last_seen": "2026-12-22",
+   "location": "",
    "reports": [
     "2026-12-18"
    ],
@@ -10763,14 +10822,14 @@
    "company": "NET CONCEPT",
    "country": "France",
    "excluded": {
-    "date": "2026-11-17",
-    "reason": "likely stale (posted 595d ago, could not confirm still open)"
+    "date": "2026-12-22",
+    "reason": "likely stale (posted 614d ago, could not confirm still open)"
    },
    "first_seen": "2026-11-17",
    "last_reported": null,
-   "last_seen": "2026-11-17",
+   "last_seen": "2026-12-22",
    "location": "Eschau (67)",
-   "posted": "2025-04-01",
+   "posted": "2025-04-17",
    "reports": [],
    "status": "active",
    "ti": "chef d equipe cordiste",
@@ -11084,7 +11143,7 @@
    "country": "Germany",
    "first_seen": "2026-08-09",
    "last_reported": "2026-12-05",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Aachen",
    "posted": "2026-02-26",
    "reports": [
@@ -12497,7 +12556,7 @@
    "country": "Portugal",
    "first_seen": "2026-09-23",
    "last_reported": "2026-10-04",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Lisboa",
    "posted": "2026-09-07",
    "reports": [
@@ -12511,7 +12570,7 @@
    "ti": "coordenador obra tecnico acesso por cordas pedreiros pintores barradores e serventes",
    "title": "Coordenador Obra, Técnico Acesso por Cordas, Pedreiros, Pintores, Barradores e Serventes",
    "urls": [
-    "https://to.indeed.com/aalhy7h99fnx"
+    "https://to.indeed.com/aacx6vty82kf"
    ]
   },
   "30486f3e81": {
@@ -12581,8 +12640,8 @@
    "country": "Spain",
    "first_seen": "2026-10-27",
    "last_reported": "2026-10-27",
-   "last_seen": "2026-12-19",
-   "location": "Tarragona, Tarragona provincia",
+   "last_seen": "2026-12-22",
+   "location": "Tarragona",
    "posted": "2026-10-15",
    "reports": [
     "2026-10-27"
@@ -12591,7 +12650,7 @@
    "ti": "oficial de 1a para trabajos en alturas",
    "title": "Oficial de 1ª (para trabajos en alturas)",
    "urls": [
-    "https://to.indeed.com/aaxj92tv4nlf"
+    "https://to.indeed.com/aas7t94hqgvk"
    ]
   },
   "306fec79eb": {
@@ -12799,11 +12858,12 @@
    "company": "Odfjell Drilling",
    "country": "Norway",
    "first_seen": "2026-10-14",
-   "last_reported": "2026-10-14",
-   "last_seen": "2026-12-08",
-   "location": "Norway",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "",
    "reports": [
-    "2026-10-14"
+    "2026-10-14",
+    "2026-12-22"
    ],
    "status": "active",
    "ti": "rope axcess technician team lead rig inspection services",
@@ -16311,7 +16371,7 @@
    "country": "Portugal",
    "first_seen": "2026-09-21",
    "last_reported": "2026-10-09",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Lisboa",
    "posted": "2026-09-11",
    "reports": [
@@ -16327,7 +16387,7 @@
    "ti": "pedreiros e pintores de alturas trabalhos em rapel",
    "title": "Pedreiros e Pintores de Alturas / Trabalhos em Rapel (M/F)",
    "urls": [
-    "https://to.indeed.com/aab7jq6zf64c"
+    "https://to.indeed.com/aavzdt2xpfbz"
    ]
   },
   "417dc3785e": {
@@ -18793,6 +18853,25 @@
     "https://to.indeed.com/aap4m7lzf8n6"
    ]
   },
+  "4bb9f8294a": {
+   "city": "",
+   "co": "unspecified via anetva bolsa empleo",
+   "company": "unspecified (via Anetva bolsa de empleo)",
+   "country": "Spain",
+   "first_seen": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "",
+   "reports": [
+    "2026-12-22"
+   ],
+   "status": "active",
+   "ti": "especialista trabajos verticales obra civil",
+   "title": "Especialista trabajos verticales obra civil",
+   "urls": [
+    "https://www.anetva.org/oferta-de-empleo/especialista-trabajos-verticales-obra-civil-2/"
+   ]
+  },
   "4bcb9d2958": {
    "city": "",
    "co": "petroplan",
@@ -20686,6 +20765,26 @@
    "title": "Advanced NDT Technician",
    "urls": [
     "https://onestopndt.com/ndt-jobs/advanced-ndt-technician-11"
+   ]
+  },
+  "527d57e967": {
+   "city": "dusseldorf",
+   "co": "supianek baugesellschaft mbh",
+   "company": "Supianek Baugesellschaft mbH",
+   "country": "Germany",
+   "first_seen": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "Düsseldorf",
+   "posted": "2026-12-17",
+   "reports": [
+    "2026-12-22"
+   ],
+   "status": "active",
+   "ti": "instandsetzer fur sanierungsprojekte im bereich windkraftanlagen",
+   "title": "Instandsetzer (m/w/d) für Sanierungsprojekte im Bereich Windkraftanlagen",
+   "urls": [
+    "https://to.indeed.com/aah9zdgjlvd8"
    ]
   },
   "527e9f3c53": {
@@ -22762,8 +22861,8 @@
    },
    "first_seen": "2026-11-07",
    "last_reported": "2026-11-07",
-   "last_seen": "2026-12-20",
-   "location": "Portugal",
+   "last_seen": "2026-12-22",
+   "location": "",
    "reports": [
     "2026-11-07"
    ],
@@ -27017,7 +27116,7 @@
    "country": "Belgium",
    "first_seen": "2026-08-19",
    "last_reported": "2026-09-26",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "location": "Damme",
    "posted": "2026-02-27",
    "reports": [
@@ -27029,7 +27128,7 @@
    "ti": "klimmer monteur bliksembeveiliging",
    "title": "Klimmer monteur bliksembeveiliging",
    "urls": [
-    "https://to.indeed.com/aam2rthtcvtl"
+    "https://to.indeed.com/aa9j664gf9z6"
    ]
   },
   "6b837140f8": {
@@ -28472,6 +28571,25 @@
     "https://rejobs.org/en/renewable-energy-jobs/159690-rope-access-technician-blade-inspection-and-repairs-blade-power-renewable-energy-services-srl-niederlassung-deutschland"
    ]
   },
+  "71bc87f3a1": {
+   "city": "",
+   "co": "future services",
+   "company": "Future Services",
+   "country": "Belgium",
+   "first_seen": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "",
+   "reports": [
+    "2026-12-22"
+   ],
+   "status": "active",
+   "ti": "irata l3 technieker offshore industrie",
+   "title": "IRATA L3 Technieker Offshore Industrie",
+   "urls": [
+    "https://www.vdab.be/vindeenjob/vacatures/73571813/irata-l3-technieker-offshore-industrie"
+   ]
+  },
   "71cbcdd557": {
    "city": "marseille",
    "co": "solano",
@@ -28903,6 +29021,25 @@
     "https://www.olx.pt/anuncio/emprego/contratamos-tcnico-de-acesso-por-cordas-alpinista-de-construo-civil-pedreiros-pintores-barradores-e-serventes-lisboa-integrao-imediata-IDJmDej.html"
    ]
   },
+  "739f074918": {
+   "city": "san dorligo della valle",
+   "co": "soluzioni termotecniche",
+   "company": "SOLUZIONI TERMOTECNICHE SRL",
+   "country": "Italy",
+   "first_seen": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "San Dorligo della Valle, Friuli-Venezia Giulia",
+   "reports": [
+    "2026-12-22"
+   ],
+   "status": "active",
+   "ti": "lavori in quota",
+   "title": "Lavori in quota",
+   "urls": [
+    "https://it.linkedin.com/jobs/view/lavori-in-quota-at-soluzioni-termotecniche-srl-3342548428"
+   ]
+  },
   "73cbec665a": {
    "city": "bois colombes",
    "co": "batibig",
@@ -28914,7 +29051,7 @@
    },
    "first_seen": "2026-08-05",
    "last_reported": "2026-10-19",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Bois-Colombes (92)",
    "posted": "2026-10-07",
    "reports": [
@@ -28925,7 +29062,7 @@
    "ti": "charge d affaires cordiste",
    "title": "Chargé d'affaires cordiste H/F",
    "urls": [
-    "https://to.indeed.com/aabqv2yccwnw"
+    "https://to.indeed.com/aakrmxdnc8j2"
    ]
   },
   "73d8fbed65": {
@@ -28940,8 +29077,8 @@
    },
    "first_seen": "2026-10-22",
    "last_reported": "2026-10-22",
-   "last_seen": "2026-12-21",
-   "location": "Norway (offshore)",
+   "last_seen": "2026-12-22",
+   "location": "",
    "reports": [
     "2026-10-22"
    ],
@@ -29251,6 +29388,25 @@
    "title": "Serviços Vertical acesso a cordas (anúncio)",
    "urls": [
     "https://www.olx.pt/d/anuncio/servios-vertical-acesso-a-cordas-IDJkazF.html"
+   ]
+  },
+  "7555a7d4d5": {
+   "city": "ludwigshafen am rhein",
+   "co": "basf se",
+   "company": "BASF SE",
+   "country": "Germany",
+   "first_seen": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "Ludwigshafen am Rhein",
+   "reports": [
+    "2026-12-22"
+   ],
+   "status": "active",
+   "ti": "industriekletterer hohenarbeiter",
+   "title": "Industriekletterer / Höhenarbeiter",
+   "urls": [
+    "https://www.arbeitsagentur.de/jobsuche/jobdetail/10001-1003809419-S"
    ]
   },
   "756e702ec1": {
@@ -29988,13 +30144,13 @@
    "company": "NET CONCEPT",
    "country": "France",
    "excluded": {
-    "date": "2026-12-19",
-    "reason": "likely stale (posted 114d ago, could not confirm still open)"
+    "date": "2026-12-22",
+    "reason": "likely stale (posted 117d ago, could not confirm still open)"
    },
    "first_seen": "2026-11-17",
    "last_reported": null,
-   "last_seen": "2026-12-19",
-   "location": "Eschau (67, near Strasbourg)",
+   "last_seen": "2026-12-22",
+   "location": "Eschau (67)",
    "posted": "2026-08-27",
    "reports": [],
    "status": "active",
@@ -30416,8 +30572,8 @@
    },
    "first_seen": "2026-08-20",
    "last_reported": "2026-10-11",
-   "last_seen": "2026-12-21",
-   "location": "Norway (offshore)",
+   "last_seen": "2026-12-22",
+   "location": "",
    "reports": [
     "2026-08-20",
     "2026-10-11"
@@ -34139,9 +34295,13 @@
    "co": "laverttical solucions en altura",
    "company": "LaVerttical, solucions en altura s.l.",
    "country": "Spain",
+   "excluded": {
+    "date": "2026-12-22",
+    "reason": "off-topic (title has no rope/height-access signal)"
+   },
    "first_seen": "2026-12-17",
    "last_reported": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Moià, Barcelona provincia",
    "posted": "2026-12-09",
    "reports": [
@@ -34151,7 +34311,7 @@
    "ti": "tecnic a en treballs en altura",
    "title": "Tècnic/a en treballs en altura",
    "urls": [
-    "https://to.indeed.com/aa2rl6gmf8wl"
+    "https://to.indeed.com/aarx9snbn4tm"
    ]
   },
   "88e484f120": {
@@ -35554,7 +35714,7 @@
    "country": "France",
    "first_seen": "2026-12-15",
    "last_reported": "2026-12-15",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Marseille 8e (13)",
    "posted": "2026-12-15",
    "reports": [
@@ -35564,7 +35724,7 @@
    "ti": "cordiste",
    "title": "CORDISTE",
    "urls": [
-    "https://to.indeed.com/aalww9s2lsn8"
+    "https://to.indeed.com/aafrgxb7q7xs"
    ]
   },
   "8eb2f7dc41": {
@@ -35999,6 +36159,25 @@
    "title": "Responsabile Tecnico Verona",
    "urls": [
     "https://to.indeed.com/aa7297cz8lkn"
+   ]
+  },
+  "90a7c3efc2": {
+   "city": "",
+   "co": "unspecified via anetva bolsa empleo",
+   "company": "unspecified (via Anetva bolsa de empleo)",
+   "country": "Spain",
+   "first_seen": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "",
+   "reports": [
+    "2026-12-22"
+   ],
+   "status": "active",
+   "ti": "tecnico de trabajos verticales",
+   "title": "Técnico de Trabajos Verticales",
+   "urls": [
+    "https://www.anetva.org/oferta-de-empleo/tecnico-de-trabajos-verticales-2/"
    ]
   },
   "90ba8dfb15": {
@@ -36518,7 +36697,7 @@
    "country": "Ireland",
    "first_seen": "2026-12-08",
    "last_reported": "2026-12-08",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Dublin, County Dublin",
    "posted": "2026-12-08",
    "reports": [
@@ -36528,7 +36707,7 @@
    "ti": "complex blade repair lead technicians blade team uk onshore",
    "title": "Complex Blade Repair Lead Technicians | Blade Team | UK Onshore",
    "urls": [
-    "https://to.indeed.com/aa9tmvxqmh82"
+    "https://to.indeed.com/aabcg782bj4p"
    ]
   },
   "929b36a9a1": {
@@ -38386,7 +38565,7 @@
    "country": "United Kingdom",
    "first_seen": "2026-09-07",
    "last_reported": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Aberdeen",
    "posted": "2026-12-21",
    "reports": [
@@ -38398,7 +38577,7 @@
    "ti": "rr rope access multi ndt radiographer",
    "title": "RR Rope Access Multi-NDT Radiographer",
    "urls": [
-    "https://to.indeed.com/aa7wz4hwrdgt"
+    "https://to.indeed.com/aakzy2qqrjvm"
    ]
   },
   "99e5cce868": {
@@ -40004,7 +40183,7 @@
    "country": "Germany",
    "first_seen": "2026-10-27",
    "last_reported": "2026-10-27",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Bremen",
    "posted": "2026-10-26",
    "reports": [
@@ -40014,7 +40193,7 @@
    "ti": "industriekletterer hohenarbeiter",
    "title": "Industriekletterer / Höhenarbeiter (w/m/d)",
    "urls": [
-    "https://to.indeed.com/aachbtbvmjhp"
+    "https://to.indeed.com/aa8cbflhjbfj"
    ]
   },
   "a1e097910f": {
@@ -40097,11 +40276,11 @@
   "a2134afb8a": {
    "city": "stoke on trent",
    "co": "pendrich height services",
-   "company": "Pendrich Height Services",
+   "company": "Pendrich Height Services Ltd",
    "country": "United Kingdom",
    "first_seen": "2026-12-09",
    "last_reported": "2026-12-09",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-22",
    "location": "Stoke-on-Trent",
    "reports": [
     "2026-12-09"
@@ -40772,12 +40951,12 @@
    "company": "Ouest Acro (Ivry sur Seine)",
    "country": "France",
    "excluded": {
-    "date": "2026-12-21",
-    "reason": "likely stale (posted 296d ago, could not confirm still open)"
+    "date": "2026-12-22",
+    "reason": "likely stale (posted 297d ago, could not confirm still open)"
    },
    "first_seen": "2026-12-17",
    "last_reported": null,
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Ivry-sur-Seine (94)",
    "posted": "2026-02-28",
    "reports": [],
@@ -40785,7 +40964,7 @@
    "ti": "cordiste experimente batiment",
    "title": "Cordiste expérimenté - Bâtiment F/H",
    "urls": [
-    "https://to.indeed.com/aafqsw7byzw2"
+    "https://to.indeed.com/aambbzfjm48m"
    ]
   },
   "a4faf32004": {
@@ -40941,8 +41120,8 @@
    "country": "Norway",
    "first_seen": "2026-08-08",
    "last_reported": "2026-10-11",
-   "last_seen": "2026-12-18",
-   "location": "Bergen",
+   "last_seen": "2026-12-22",
+   "location": "",
    "reports": [
     "2026-08-08",
     "2026-10-11"
@@ -41077,7 +41256,7 @@
    "country": "France",
    "first_seen": "2026-08-21",
    "last_reported": "2026-11-24",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "location": "Castanet-Tolosan (31)",
    "posted": "2026-11-23",
    "reports": [
@@ -41093,7 +41272,7 @@
    "ti": "chef d equipe cordiste macon",
    "title": "Chef d'équipe cordiste maçon H/F",
    "urls": [
-    "https://to.indeed.com/aaghlh6dmnyh"
+    "https://to.indeed.com/aamg2ssprt9b"
    ]
   },
   "a62484fad2": {
@@ -42172,7 +42351,7 @@
    "country": "France",
    "first_seen": "2026-12-07",
    "last_reported": "2026-12-07",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Arcueil (94)",
    "posted": "2026-11-27",
    "reports": [
@@ -42182,7 +42361,7 @@
    "ti": "charge d affaires ravalement cordistes",
    "title": "Chargé d'affaires ravalement / cordistes",
    "urls": [
-    "https://to.indeed.com/aaskcvcfrbph"
+    "https://to.indeed.com/aaxx6s6nx7db"
    ]
   },
   "abd022ff1e": {
@@ -43214,7 +43393,7 @@
    "country": "France",
    "first_seen": "2026-10-27",
    "last_reported": "2026-11-24",
-   "last_seen": "2026-12-19",
+   "last_seen": "2026-12-22",
    "location": "Castanet-Tolosan (31)",
    "posted": "2026-11-23",
    "reports": [
@@ -43225,7 +43404,7 @@
    "ti": "chef d equipe couvreur zingueur cordiste",
    "title": "Chef d'équipe couvreur zingueur cordiste H/F",
    "urls": [
-    "https://to.indeed.com/aav726kys4fx"
+    "https://to.indeed.com/aafz9227rnzg"
    ]
   },
   "aecc491ba5": {
@@ -43593,6 +43772,25 @@
    "title": "Chef d'Équipe Cordiste (H/F)",
    "urls": [
     "https://candidat.francetravail.fr/offres/recherche/detail/206XTJB"
+   ]
+  },
+  "afe480f18d": {
+   "city": "",
+   "co": "unspecified via anetva bolsa empleo",
+   "company": "unspecified (via Anetva bolsa de empleo)",
+   "country": "Spain",
+   "first_seen": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "Madrid",
+   "reports": [
+    "2026-12-22"
+   ],
+   "status": "active",
+   "ti": "albanil en trabajos verticales en madrid",
+   "title": "Albañil en trabajos verticales en Madrid",
+   "urls": [
+    "https://www.anetva.org/oferta-de-empleo/albanil-en-trabajos-verticales-en-madrid-2/"
    ]
   },
   "afeb483a77": {
@@ -45904,8 +46102,8 @@
    "country": "Spain",
    "first_seen": "2026-08-05",
    "last_reported": "2026-12-09",
-   "last_seen": "2026-12-21",
-   "location": "Madrid, Madrid provincia",
+   "last_seen": "2026-12-22",
+   "location": "Madrid",
    "posted": "2026-12-09",
    "reports": [
     "2026-08-05",
@@ -45919,7 +46117,7 @@
    "ti": "operario a de trabajos en altura",
    "title": "Operario/a de trabajos en altura",
    "urls": [
-    "https://to.indeed.com/aa7b2zpjtxw8"
+    "https://to.indeed.com/aadzvgtbh7bn"
    ]
   },
   "b9d4094394": {
@@ -47862,6 +48060,25 @@
     "https://to.indeed.com/aarvltrz2rqc"
    ]
   },
+  "c1869aea97": {
+   "city": "lystrup",
+   "co": "swire renewable energy",
+   "company": "Swire (Renewable Energy)",
+   "country": "Denmark",
+   "first_seen": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "Lystrup (near Aarhus)",
+   "reports": [
+    "2026-12-22"
+   ],
+   "status": "active",
+   "ti": "rope access ndt technician",
+   "title": "Rope Access NDT Technician",
+   "urls": [
+    "https://dk.indeed.com/cmp/Swire/jobs"
+   ]
+  },
   "c1ab804eb6": {
    "city": "valencia",
    "co": "not stated in listing via anetva bolsa empleo",
@@ -48045,13 +48262,13 @@
    "company": "Langset Rope Access AS",
    "country": "Norway",
    "excluded": {
-    "date": "2026-12-14",
-    "reason": "verified closed"
+    "date": "2026-12-22",
+    "reason": "off-topic (title has no rope/height-access signal)"
    },
    "first_seen": "2026-10-04",
    "last_reported": "2026-10-04",
-   "last_seen": "2026-12-21",
-   "location": "Norway",
+   "last_seen": "2026-12-22",
+   "location": "",
    "reports": [
     "2026-10-04"
    ],
@@ -48427,11 +48644,15 @@
   "c4037c1078": {
    "city": "stoke on trent",
    "co": "ubiq",
-   "company": "UbiQ Group",
+   "company": "UbiQ Group Ltd",
    "country": "United Kingdom",
+   "excluded": {
+    "date": "2026-12-22",
+    "reason": "off-topic (title has no rope/height-access signal)"
+   },
    "first_seen": "2026-12-05",
    "last_reported": "2026-12-05",
-   "last_seen": "2026-12-09",
+   "last_seen": "2026-12-22",
    "location": "Stoke-on-Trent",
    "reports": [
     "2026-12-05"
@@ -49216,8 +49437,8 @@
    "country": "United Kingdom",
    "first_seen": "2026-10-14",
    "last_reported": "2026-10-15",
-   "last_seen": "2026-12-20",
-   "location": "Liverpool Bay, England (offshore decommissioning)",
+   "last_seen": "2026-12-22",
+   "location": "Liverpool Bay",
    "posted": "2026-07-07",
    "reports": [
     "2026-10-15"
@@ -49601,6 +49822,25 @@
    "title": "Project Manager",
    "urls": [
     "https://to.indeed.com/aakh29t2jgc8"
+   ]
+  },
+  "c8de854c77": {
+   "city": "barcelona",
+   "co": "unspecified via anetva bolsa empleo",
+   "company": "unspecified (via Anetva bolsa de empleo)",
+   "country": "Spain",
+   "first_seen": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "Barcelona",
+   "reports": [
+    "2026-12-22"
+   ],
+   "status": "active",
+   "ti": "albanil en trabajos verticales en barcelona",
+   "title": "Albañil en trabajos verticales en Barcelona",
+   "urls": [
+    "https://www.anetva.org/oferta-de-empleo/albanil-en-trabajos-verticales-en-barcelona/"
    ]
   },
   "c8fc02d928": {
@@ -50602,7 +50842,7 @@
    "country": "Germany",
    "first_seen": "2026-10-16",
    "last_reported": "2026-10-16",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Rostock",
    "posted": "2026-08-14",
    "reports": [
@@ -50622,7 +50862,7 @@
    "country": "Belgium",
    "first_seen": "2026-10-11",
    "last_reported": "2026-12-03",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Grobbendonk",
    "posted": "2026-09-08",
    "reports": [
@@ -50632,7 +50872,7 @@
    "ti": "lijnwerker klimmer m v",
    "title": "LIJNWERKER/ KLIMMER M/V",
    "urls": [
-    "https://to.indeed.com/aalr7nkr98hq"
+    "https://to.indeed.com/aagslbr9qvtq"
    ]
   },
   "cc395568e8": {
@@ -50963,6 +51203,25 @@
     "https://rejobs.org/en/renewable-energy-jobs/98030-wind-turbine-service-technician-mwd-swire-renewable-energy"
    ]
   },
+  "cd54f0d0f2": {
+   "city": "",
+   "co": "unspecified via vdab",
+   "company": "unspecified (via VDAB)",
+   "country": "Belgium",
+   "first_seen": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "",
+   "reports": [
+    "2026-12-22"
+   ],
+   "status": "active",
+   "ti": "rigger klimmer",
+   "title": "Rigger Klimmer",
+   "urls": [
+    "https://www.vdab.be/vindeenjob/vacatures/74229480/rigger-klimmer"
+   ]
+  },
   "cd6df517d9": {
    "city": "bergschenhoek",
    "co": "bilfinger nl",
@@ -51158,6 +51417,26 @@
    "urls": [
     "https://bnlaltradservices.recruitee.com/o/werkvoorbereider-rope-access-3?lang=en",
     "https://www.werkzoeken.nl/vacatures-in/rotterdam/13768144-werkvoorbereider-rope-access/"
+   ]
+  },
+  "cdc9d98ea2": {
+   "city": "aberdeen",
+   "co": "bilfinger nl",
+   "company": "Bilfinger NL",
+   "country": "United Kingdom",
+   "first_seen": "2026-12-22",
+   "last_reported": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "location": "Aberdeen",
+   "posted": "2026-12-21",
+   "reports": [
+    "2026-12-22"
+   ],
+   "status": "active",
+   "ti": "rr rope access multi ndt radiographer",
+   "title": "RR Rope Access Multi-NDT Radiographer",
+   "urls": [
+    "https://to.indeed.com/aa4rk7stcksh"
    ]
   },
   "cdd6d1f4e4": {
@@ -52853,7 +53132,7 @@
    "country": "Germany",
    "first_seen": "2026-10-11",
    "last_reported": "2026-11-06",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-22",
    "location": "Mönchengladbach",
    "posted": "2026-10-31",
    "reports": [
@@ -55916,7 +56195,7 @@
    "country": "Denmark",
    "first_seen": "2026-10-08",
    "last_reported": "2026-12-05",
-   "last_seen": "2026-12-05",
+   "last_seen": "2026-12-22",
    "location": "Esbjerg",
    "reports": [
     "2026-10-08",
@@ -55927,9 +56206,9 @@
    "ti": "rope access project lead",
    "title": "Rope Access Project Lead",
    "urls": [
+    "https://rejobs.org/en/renewable-energy-jobs/54111-rope-access-project-lead-esbjerg-denmark-semco-maritime-esbjerg-denmark",
     "https://www.jobindex.dk/jobannonce/r12498616/rope-access-project-lead",
-    "https://rejobs.org/es/empleos-en-energia-renovable/54111-rope-access-project-lead-esbjerg-denmark-semco-maritime-esbjerg-denmark",
-    "https://rejobs.org/en/renewable-energy-jobs/54111-rope-access-project-lead-esbjerg-denmark-semco-maritime-esbjerg-denmark"
+    "https://rejobs.org/es/empleos-en-energia-renovable/54111-rope-access-project-lead-esbjerg-denmark-semco-maritime-esbjerg-denmark"
    ]
   },
   "e24c815cbb": {
@@ -56019,7 +56298,7 @@
    "country": "France",
    "first_seen": "2026-12-17",
    "last_reported": "2026-12-17",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "location": "Paris (75)",
    "posted": "2026-12-17",
    "reports": [
@@ -56029,7 +56308,7 @@
    "ti": "monteur cordiste couvreur",
    "title": "Monteur cordiste couvreur (H/F)",
    "urls": [
-    "https://to.indeed.com/aa6k24mdx76z"
+    "https://to.indeed.com/aayt9ncpqtvg"
    ]
   },
   "e2d39d3374": {
@@ -61907,14 +62186,14 @@
    "country": "Belgium",
    "first_seen": "2026-12-05",
    "last_reported": "2026-12-05",
-   "last_seen": "2026-12-05",
-   "location": "Zelzate/Eeklo",
+   "last_seen": "2026-12-22",
+   "location": "Zelzate/Eeklo area",
    "reports": [
     "2026-12-05"
    ],
    "status": "active",
    "ti": "fall protection technician east flanders region zelzate eeklo",
-   "title": "Fall protection technician - East Flanders region (Zelzate/Eeklo)",
+   "title": "Fall Protection Technician (East Flanders region - Zelzate/Eeklo)",
    "urls": [
     "https://vdp.com/EN/vacatures/date/desc/1/3609/0/fall-protection-technician-east-flanders-region-zelzateeeklo.html"
    ]
@@ -62731,7 +63010,7 @@
   }
  },
  "meta": {
-  "last_run": "2026-12-21",
+  "last_run": "2026-12-22",
   "migrated_from": "seen_jobs.json"
  },
  "version": 1
