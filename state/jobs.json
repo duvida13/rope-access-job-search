@@ -120,6 +120,26 @@
     "https://emprego.sapo.pt/offers/tecnico-de-acesso-por-cordas?id=5093aa7b-f696-4b92-8afd-205d74d587d1"
    ]
   },
+  "00696fc912": {
+   "city": "la madeleine",
+   "co": "plus haut",
+   "company": "PLUS HAUT",
+   "country": "France",
+   "first_seen": "2026-12-24",
+   "last_reported": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "location": "La Madeleine (59)",
+   "posted": "2026-12-21",
+   "reports": [
+    "2026-12-24"
+   ],
+   "status": "active",
+   "ti": "chef d equipe cordiste",
+   "title": "Chef d'équipe cordiste H/F",
+   "urls": [
+    "https://to.indeed.com/aawp9qhtqmg9"
+   ]
+  },
   "006c75e3cc": {
    "city": "chalon sur saone",
    "co": "genesis rh",
@@ -824,8 +844,8 @@
    "country": "France",
    "first_seen": "2026-09-30",
    "last_reported": "2026-12-17",
-   "last_seen": "2026-12-23",
-   "location": "Paris (75), France",
+   "last_seen": "2026-12-24",
+   "location": "Paris (75)",
    "posted": "2026-12-16",
    "reports": [
     "2026-09-30",
@@ -836,7 +856,7 @@
    "ti": "cordiste polyvalent",
    "title": "Cordiste polyvalent H/F",
    "urls": [
-    "https://to.indeed.com/aafyzzvrwfhc",
+    "https://to.indeed.com/aatlxygj8tt9",
     "https://candidat.francetravail.fr/offres/recherche/detail/199QGDR"
    ]
   },
@@ -4557,6 +4577,26 @@
     "novurl::Grupo MDN::Alpinista / Rapel::PT"
    ]
   },
+  "12319f2d42": {
+   "city": "le havre",
+   "co": "proman",
+   "company": "PROMAN",
+   "country": "France",
+   "first_seen": "2026-12-24",
+   "last_reported": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "location": "Le Havre (76)",
+   "posted": "2026-12-16",
+   "reports": [
+    "2026-12-24"
+   ],
+   "status": "active",
+   "ti": "cordiste forage",
+   "title": "Cordiste forage H/F",
+   "urls": [
+    "https://to.indeed.com/aaxdcsts6hsk"
+   ]
+  },
   "124ff23390": {
    "city": "london",
    "co": "tsr recruitment",
@@ -6155,8 +6195,8 @@
    "country": "Germany",
    "first_seen": "2026-08-08",
    "last_reported": "2026-09-07",
-   "last_seen": "2026-12-23",
-   "location": "Hamburg, Germany",
+   "last_seen": "2026-12-24",
+   "location": "Hamburg",
    "posted": "2026-02-27",
    "reports": [
     "2026-08-08",
@@ -6172,7 +6212,7 @@
    "ti": "vollzeit kletterer industriekletterer",
    "title": "Vollzeit-Kletterer/Industriekletterer",
    "urls": [
-    "https://to.indeed.com/aap89d64lyjd"
+    "https://to.indeed.com/aa99bjdn8q6m"
    ]
   },
   "1798dab2a7": {
@@ -6417,7 +6457,7 @@
    },
    "first_seen": "2026-10-04",
    "last_reported": "2026-10-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "location": "Norway",
    "reports": [
     "2026-10-04"
@@ -8721,6 +8761,25 @@
     "https://to.indeed.com/aandykkd8bfz"
    ]
   },
+  "218c224131": {
+   "city": "",
+   "co": "rigg access recruiter",
+   "company": "Rigg Access (recruiter)",
+   "country": "United Kingdom",
+   "first_seen": "2026-12-24",
+   "last_reported": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "location": "United Kingdom / Netherlands / Denmark",
+   "reports": [
+    "2026-12-24"
+   ],
+   "status": "active",
+   "ti": "rope access wind turbine technicians uk netherlands and denmark",
+   "title": "Rope Access Wind Turbine Technicians (UK, Netherlands and Denmark)",
+   "urls": [
+    "https://www.rigg-access.com/jobs/rope-access-wind-turbine-technicians-needed-in-united-kingdom-netherlands-and-denmark/10616"
+   ]
+  },
   "21a2dce2ca": {
    "city": "",
    "co": "vinde tt vinde tilkomstteknikk",
@@ -9377,12 +9436,12 @@
    "company": "Acrobatica",
    "country": "Italy",
    "excluded": {
-    "date": "2026-12-17",
-    "reason": "likely stale (posted 292d ago, could not confirm still open)"
+    "date": "2026-12-24",
+    "reason": "likely stale (posted 299d ago, could not confirm still open)"
    },
    "first_seen": "2026-11-19",
    "last_reported": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-24",
    "location": "Venezia, Veneto",
    "posted": "2026-02-28",
    "reports": [],
@@ -9390,7 +9449,7 @@
    "ti": "tecnico commerciale venezia",
    "title": "Tecnico Commerciale Venezia",
    "urls": [
-    "https://to.indeed.com/aac6sgv8hngp"
+    "https://to.indeed.com/aaqbfvq7z6df"
    ]
   },
   "24d523797c": {
@@ -9681,6 +9740,25 @@
    "title": "Service Technician",
    "urls": [
     "https://careers.vestas.com/job/Aarhus-N-Service-Technician-Regi/1288489001"
+   ]
+  },
+  "25c35f7d94": {
+   "city": "san dorligo della valle",
+   "co": "soluzioni termotecniche",
+   "company": "Soluzioni Termotecniche SRL",
+   "country": "Italy",
+   "first_seen": "2026-12-24",
+   "last_reported": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "location": "San Dorligo della Valle, Friuli-Venezia Giulia",
+   "reports": [
+    "2026-12-24"
+   ],
+   "status": "active",
+   "ti": "lavori in quota operaio apprendista",
+   "title": "Lavori in quota (operaio/apprendista)",
+   "urls": [
+    "https://it.linkedin.com/jobs/view/lavori-in-quota-at-soluzioni-termotecniche-srl-3342548428"
    ]
   },
   "25db056d1d": {
@@ -11163,8 +11241,8 @@
    "country": "Germany",
    "first_seen": "2026-08-09",
    "last_reported": "2026-12-05",
-   "last_seen": "2026-12-23",
-   "location": "Aachen, Germany",
+   "last_seen": "2026-12-24",
+   "location": "Aachen",
    "posted": "2026-02-26",
    "reports": [
     "2026-08-09",
@@ -12576,7 +12654,7 @@
    "country": "Portugal",
    "first_seen": "2026-09-23",
    "last_reported": "2026-10-04",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "location": "Lisboa",
    "posted": "2026-09-07",
    "reports": [
@@ -12590,7 +12668,7 @@
    "ti": "coordenador obra tecnico acesso por cordas pedreiros pintores barradores e serventes",
    "title": "Coordenador Obra, Técnico Acesso por Cordas, Pedreiros, Pintores, Barradores e Serventes",
    "urls": [
-    "https://to.indeed.com/aaspvqwz4r9c"
+    "https://to.indeed.com/aavsqjgbkznv"
    ]
   },
   "30486f3e81": {
@@ -16391,7 +16469,7 @@
    "country": "Portugal",
    "first_seen": "2026-09-21",
    "last_reported": "2026-10-09",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "location": "Lisboa",
    "posted": "2026-09-11",
    "reports": [
@@ -16407,7 +16485,7 @@
    "ti": "pedreiros e pintores de alturas trabalhos em rapel",
    "title": "Pedreiros e Pintores de Alturas / Trabalhos em Rapel (M/F)",
    "urls": [
-    "https://to.indeed.com/aagmbwnl846y"
+    "https://to.indeed.com/aa2hb8dwtxkz"
    ]
   },
   "417dc3785e": {
@@ -25124,8 +25202,8 @@
    "country": "United Kingdom",
    "first_seen": "2026-09-26",
    "last_reported": "2026-12-03",
-   "last_seen": "2026-12-08",
-   "location": "United Kingdom",
+   "last_seen": "2026-12-24",
+   "location": "United Kingdom (offshore)",
    "posted": "2026-07-07",
    "reports": [
     "2026-09-26",
@@ -29128,8 +29206,8 @@
    },
    "first_seen": "2026-08-05",
    "last_reported": "2026-10-19",
-   "last_seen": "2026-12-23",
-   "location": "Bois-Colombes (92), France",
+   "last_seen": "2026-12-24",
+   "location": "Bois-Colombes (92)",
    "posted": "2026-10-07",
    "reports": [
     "2026-08-05",
@@ -29139,7 +29217,7 @@
    "ti": "charge d affaires cordiste",
    "title": "Chargé d'affaires cordiste H/F",
    "urls": [
-    "https://to.indeed.com/aacvtly9fnmb"
+    "https://to.indeed.com/aap8jwmghvvs"
    ]
   },
   "73d8fbed65": {
@@ -29154,8 +29232,8 @@
    },
    "first_seen": "2026-10-22",
    "last_reported": "2026-10-22",
-   "last_seen": "2026-12-22",
-   "location": "",
+   "last_seen": "2026-12-24",
+   "location": "Stavanger",
    "reports": [
     "2026-10-22"
    ],
@@ -30342,7 +30420,7 @@
    "country": "Germany",
    "first_seen": "2026-08-05",
    "last_reported": "2026-11-19",
-   "last_seen": "2026-12-03",
+   "last_seen": "2026-12-24",
    "location": "Herne",
    "posted": "2026-11-18",
    "reports": [
@@ -30363,7 +30441,7 @@
    "ti": "aufsichtsfuhrender hohenarbeiter industriekletterer",
    "title": "Aufsichtsführender Höhenarbeiter / Industriekletterer (m/w/d)",
    "urls": [
-    "https://to.indeed.com/aaccm46byynn"
+    "https://to.indeed.com/aasfb6hwszgs"
    ]
   },
   "78a9d21466": {
@@ -30649,8 +30727,8 @@
    },
    "first_seen": "2026-08-20",
    "last_reported": "2026-10-11",
-   "last_seen": "2026-12-23",
-   "location": "Bergen, Norway",
+   "last_seen": "2026-12-24",
+   "location": "Norway (offshore)",
    "reports": [
     "2026-08-20",
     "2026-10-11"
@@ -34007,12 +34085,12 @@
    "company": "Acrobatica",
    "country": "Italy",
    "excluded": {
-    "date": "2026-12-17",
-    "reason": "likely stale (posted 292d ago, could not confirm still open)"
+    "date": "2026-12-24",
+    "reason": "likely stale (posted 299d ago, could not confirm still open)"
    },
    "first_seen": "2026-11-19",
    "last_reported": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-24",
    "location": "Milano, Lombardia",
    "posted": "2026-02-28",
    "reports": [],
@@ -34020,7 +34098,7 @@
    "ti": "tecnico commerciale milano",
    "title": "Tecnico Commerciale Milano",
    "urls": [
-    "https://to.indeed.com/aaks8k2mlcpz"
+    "https://to.indeed.com/aa2csdj7crsb"
    ]
   },
   "8725833694": {
@@ -34220,7 +34298,7 @@
    "country": "France",
    "first_seen": "2026-12-17",
    "last_reported": "2026-12-17",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-24",
    "location": "Avelin (59)",
    "posted": "2026-12-07",
    "reports": [
@@ -34230,7 +34308,7 @@
    "ti": "formation cordiste",
    "title": "Formation Cordiste H/F",
    "urls": [
-    "https://to.indeed.com/aangf97xgkx7"
+    "https://to.indeed.com/aa4ctg9wg4yv"
    ]
   },
   "8850addebb": {
@@ -34398,7 +34476,7 @@
    },
    "first_seen": "2026-12-17",
    "last_reported": "2026-12-17",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "location": "Moià, Barcelona provincia",
    "posted": "2026-12-09",
    "reports": [
@@ -34408,7 +34486,7 @@
    "ti": "tecnic a en treballs en altura",
    "title": "Tècnic/a en treballs en altura",
    "urls": [
-    "https://to.indeed.com/aa4xgpxd4zzg"
+    "https://to.indeed.com/aalngsmkj8l6"
    ]
   },
   "88e484f120": {
@@ -34496,7 +34574,7 @@
    "country": "Italy",
    "first_seen": "2026-12-17",
    "last_reported": "2026-12-17",
-   "last_seen": "2026-12-20",
+   "last_seen": "2026-12-24",
    "location": "Roma, Lazio",
    "posted": "2026-12-09",
    "reports": [
@@ -34506,7 +34584,7 @@
    "ti": "operatore su fune rocciatore edile con attestato 32 ore roma centro",
    "title": "Operatore su Fune (Rocciatore Edile) con attestato 32 ore - Roma Centro",
    "urls": [
-    "https://to.indeed.com/aalvrc6zlbnr"
+    "https://to.indeed.com/aanr8t6jtvrx"
    ]
   },
   "897c8c87d2": {
@@ -35811,7 +35889,7 @@
    "country": "France",
    "first_seen": "2026-12-15",
    "last_reported": "2026-12-15",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "location": "Marseille 8e (13)",
    "posted": "2026-12-15",
    "reports": [
@@ -35821,7 +35899,7 @@
    "ti": "cordiste",
    "title": "CORDISTE",
    "urls": [
-    "https://to.indeed.com/aafrgxb7q7xs"
+    "https://to.indeed.com/aaxwpvvf9jw9"
    ]
   },
   "8eb2f7dc41": {
@@ -36791,8 +36869,8 @@
    "country": "Ireland",
    "first_seen": "2026-12-08",
    "last_reported": "2026-12-08",
-   "last_seen": "2026-12-23",
-   "location": "Dublin, County Dublin, Ireland",
+   "last_seen": "2026-12-24",
+   "location": "Dublin, County Dublin",
    "posted": "2026-12-08",
    "reports": [
     "2026-12-08"
@@ -36801,7 +36879,7 @@
    "ti": "complex blade repair lead technicians blade team uk onshore",
    "title": "Complex Blade Repair Lead Technicians | Blade Team | UK Onshore",
    "urls": [
-    "https://to.indeed.com/aaztrlwszmrr"
+    "https://to.indeed.com/aa8w4bjlyz6t"
    ]
   },
   "929b36a9a1": {
@@ -37498,20 +37576,20 @@
    "company": "Ouest Acro",
    "country": "France",
    "excluded": {
-    "date": "2026-12-23",
-    "reason": "likely stale (posted 298d ago, could not confirm still open)"
+    "date": "2026-12-24",
+    "reason": "likely stale (posted 299d ago, could not confirm still open)"
    },
    "first_seen": "2026-12-20",
    "last_reported": null,
-   "last_seen": "2026-12-23",
-   "location": "Ivry-sur-Seine (94), France",
+   "last_seen": "2026-12-24",
+   "location": "Ivry-sur-Seine (94)",
    "posted": "2026-02-28",
    "reports": [],
    "status": "active",
    "ti": "cordiste experimente batiment",
    "title": "Cordiste expérimenté - Bâtiment F/H",
    "urls": [
-    "https://to.indeed.com/aatmy92jgqyr"
+    "https://to.indeed.com/aagqdzzljg4c"
    ]
   },
   "95078650f4": {
@@ -38678,8 +38756,8 @@
    "country": "United Kingdom",
    "first_seen": "2026-09-07",
    "last_reported": "2026-12-21",
-   "last_seen": "2026-12-23",
-   "location": "Aberdeen, UK",
+   "last_seen": "2026-12-24",
+   "location": "Aberdeen",
    "posted": "2026-12-21",
    "reports": [
     "2026-09-07",
@@ -38690,7 +38768,7 @@
    "ti": "rr rope access multi ndt radiographer",
    "title": "RR Rope Access Multi-NDT Radiographer",
    "urls": [
-    "https://to.indeed.com/aatrgr6c8pq9"
+    "https://to.indeed.com/aabwrz4qp7xz"
    ]
   },
   "99e5cce868": {
@@ -38719,7 +38797,7 @@
    "country": "France",
    "first_seen": "2026-08-20",
    "last_reported": "2026-10-05",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-24",
    "location": "Saint-Martin-du-Manoir (76)",
    "posted": "2026-03-12",
    "reports": [
@@ -38735,7 +38813,7 @@
    "ti": "cordiste irata 2 3",
    "title": "Cordiste IRATA 2 - 3 H/F",
    "urls": [
-    "https://to.indeed.com/aar86tbfdf9j"
+    "https://to.indeed.com/aakzjqhvbfnt"
    ]
   },
   "9a6df9d691": {
@@ -40296,8 +40374,8 @@
    "country": "Germany",
    "first_seen": "2026-10-27",
    "last_reported": "2026-10-27",
-   "last_seen": "2026-12-23",
-   "location": "Bremen, Germany",
+   "last_seen": "2026-12-24",
+   "location": "Bremen",
    "posted": "2026-10-26",
    "reports": [
     "2026-10-27"
@@ -40306,7 +40384,7 @@
    "ti": "industriekletterer hohenarbeiter",
    "title": "Industriekletterer / Höhenarbeiter (w/m/d)",
    "urls": [
-    "https://to.indeed.com/aaz98ztnw66d"
+    "https://to.indeed.com/aaqmcbz6p9cd"
    ]
   },
   "a1e097910f": {
@@ -42464,7 +42542,7 @@
    "country": "France",
    "first_seen": "2026-12-07",
    "last_reported": "2026-12-07",
-   "last_seen": "2026-12-22",
+   "last_seen": "2026-12-24",
    "location": "Arcueil (94)",
    "posted": "2026-11-27",
    "reports": [
@@ -42474,7 +42552,7 @@
    "ti": "charge d affaires ravalement cordistes",
    "title": "Chargé d'affaires ravalement / cordistes",
    "urls": [
-    "https://to.indeed.com/aaxx6s6nx7db"
+    "https://to.indeed.com/aabdc62ghd9c"
    ]
   },
   "abd022ff1e": {
@@ -45665,6 +45743,28 @@
     "https://scotjobsnet.co.uk/job/rope-access-ndt-technician-irata-l3-pcn-vt2"
    ]
   },
+  "b6fd511674": {
+   "city": "le havre",
+   "co": "ouest acro",
+   "company": "Ouest Acro",
+   "country": "France",
+   "excluded": {
+    "date": "2026-12-24",
+    "reason": "likely stale (posted 299d ago, could not confirm still open)"
+   },
+   "first_seen": "2026-12-24",
+   "last_reported": null,
+   "last_seen": "2026-12-24",
+   "location": "Le Havre (76)",
+   "posted": "2026-02-28",
+   "reports": [],
+   "status": "active",
+   "ti": "cordiste experimente nucleaire",
+   "title": "Cordiste expérimenté - Nucléaire F/H",
+   "urls": [
+    "https://to.indeed.com/aan7tjmnlsbt"
+   ]
+  },
   "b702126fac": {
    "city": "gunskirchen",
    "co": "hoehenwerkstatt",
@@ -45731,7 +45831,7 @@
    "country": "France",
    "first_seen": "2026-08-29",
    "last_reported": "2026-08-29",
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-24",
    "location": "Le Havre (76)",
    "posted": "2026-02-27",
    "reports": [
@@ -45741,7 +45841,7 @@
    "ti": "technicien cordiste",
    "title": "Technicien cordiste H/F",
    "urls": [
-    "https://to.indeed.com/aaqx7gynz79l"
+    "https://to.indeed.com/aaxq68r4pq64"
    ]
   },
   "b790f8f79e": {
@@ -48400,8 +48500,8 @@
    },
    "first_seen": "2026-10-04",
    "last_reported": "2026-10-04",
-   "last_seen": "2026-12-22",
-   "location": "",
+   "last_seen": "2026-12-24",
+   "location": "Norway",
    "reports": [
     "2026-10-04"
    ],
@@ -50975,8 +51075,8 @@
    "country": "Germany",
    "first_seen": "2026-10-16",
    "last_reported": "2026-10-16",
-   "last_seen": "2026-12-23",
-   "location": "Rostock, Germany",
+   "last_seen": "2026-12-24",
+   "location": "Rostock",
    "posted": "2026-08-14",
    "reports": [
     "2026-10-16"
@@ -50995,8 +51095,8 @@
    "country": "Belgium",
    "first_seen": "2026-10-11",
    "last_reported": "2026-12-03",
-   "last_seen": "2026-12-23",
-   "location": "Grobbendonk, Belgium",
+   "last_seen": "2026-12-24",
+   "location": "Grobbendonk",
    "posted": "2026-09-08",
    "reports": [
     "2026-12-03"
@@ -51005,7 +51105,7 @@
    "ti": "lijnwerker klimmer m v",
    "title": "LIJNWERKER/ KLIMMER M/V",
    "urls": [
-    "https://to.indeed.com/aawvwj99pmmr"
+    "https://to.indeed.com/aampln99ynrn"
    ]
   },
   "cc395568e8": {
@@ -53265,8 +53365,8 @@
    "country": "Germany",
    "first_seen": "2026-10-11",
    "last_reported": "2026-11-06",
-   "last_seen": "2026-12-23",
-   "location": "Mönchengladbach, Germany",
+   "last_seen": "2026-12-24",
+   "location": "Mönchengladbach",
    "posted": "2026-10-31",
    "reports": [
     "2026-10-11",
@@ -56431,8 +56531,8 @@
    "country": "France",
    "first_seen": "2026-12-17",
    "last_reported": "2026-12-17",
-   "last_seen": "2026-12-23",
-   "location": "Paris (75), France",
+   "last_seen": "2026-12-24",
+   "location": "Paris (75)",
    "posted": "2026-12-17",
    "reports": [
     "2026-12-17"
@@ -56441,7 +56541,7 @@
    "ti": "monteur cordiste couvreur",
    "title": "Monteur cordiste couvreur (H/F)",
    "urls": [
-    "https://to.indeed.com/aayv7hbwyqvt"
+    "https://to.indeed.com/aamry47zffbr"
    ]
   },
   "e2d39d3374": {
@@ -58264,6 +58364,28 @@
     "https://candidat.francetravail.fr/offres/recherche/detail/212CPLL"
    ]
   },
+  "eb93602c9b": {
+   "city": "velletri",
+   "co": "acrobatica",
+   "company": "Acrobatica",
+   "country": "Italy",
+   "excluded": {
+    "date": "2026-12-24",
+    "reason": "likely stale (posted 99d ago, could not confirm still open)"
+   },
+   "first_seen": "2026-12-24",
+   "last_reported": null,
+   "last_seen": "2026-12-24",
+   "location": "Velletri, Lazio",
+   "posted": "2026-09-16",
+   "reports": [],
+   "status": "active",
+   "ti": "tecnico commerciale velletri",
+   "title": "Tecnico Commerciale - Velletri",
+   "urls": [
+    "https://to.indeed.com/aa7qb4l7sgpm"
+   ]
+  },
   "eb9610efe9": {
    "city": "bergen",
    "co": "odfjell drilling technology",
@@ -59215,12 +59337,12 @@
    "company": "Acrobatica",
    "country": "Italy",
    "excluded": {
-    "date": "2026-12-17",
-    "reason": "likely stale (posted 290d ago, could not confirm still open)"
+    "date": "2026-12-24",
+    "reason": "likely stale (posted 297d ago, could not confirm still open)"
    },
    "first_seen": "2026-10-20",
    "last_reported": null,
-   "last_seen": "2026-12-17",
+   "last_seen": "2026-12-24",
    "location": "Roma, Lazio",
    "posted": "2026-03-02",
    "reports": [],
@@ -59228,7 +59350,7 @@
    "ti": "tecnico commerciale roma",
    "title": "Tecnico Commerciale Roma",
    "urls": [
-    "https://to.indeed.com/aabbmdnrnnqg"
+    "https://to.indeed.com/aah7bhjzxn47"
    ]
   },
   "ef6a8ec1f3": {
@@ -63143,7 +63265,7 @@
   }
  },
  "meta": {
-  "last_run": "2026-12-23",
+  "last_run": "2026-12-24",
   "migrated_from": "seen_jobs.json"
  },
  "version": 1
